@@ -48,6 +48,12 @@ Przy aktualizacji zachowaj stare części (`git mv` do `teksty/czesci/<wersja>/`
 wszystkie `teksty/czesci/pl-*.json`. Kod Vortexa (`vortex-src/`) nie jest w repo: `git clone --depth 1 --branch v2.12.0
 https://github.com/Nexus-Mods/Vortex.git vortex-src`.
 
+## Wydanie
+
+1. Zmień wersję w `package.json` i dodaj jej sekcję w [CHANGELOG.md](CHANGELOG.md).
+2. Na GitHubie: **Actions → Wydanie → Run workflow** (gałąź `main`). Workflow powtarza testy, buduje paczkę i dopiero
+   potem tworzy tag i wydanie. Paczkę `.zip` z wydania wgraj ręcznie na Nexus Mods.
+
 ## Pliki
 
 | Ścieżka | Co to |
@@ -57,7 +63,8 @@ https://github.com/Nexus-Mods/Vortex.git vortex-src`.
 | `teksty/en-locales.json`, `teksty/pl-locales.json` | klucze z `locales/en` Vortexa i ich tłumaczenie (ręczne) |
 | `teksty/czesci/` | części do tłumaczenia (`en-NN`) i tłumaczenia (`pl-NN`) |
 | `SLOWNIK.md` | zasady stylu i słownik pojęć |
-| `scripts/` | `wyciagnij`, `podziel`, `sprawdz`, `paczka` |
+| `scripts/` | `wyciagnij`, `podziel`, `sprawdz`, `sprawdz-locales`, `paczka` |
+| `CHANGELOG.md` | lista zmian; sekcja bieżącej wersji jest opisem wydania |
 
 ## Licencja
 
