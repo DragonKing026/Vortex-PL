@@ -1,0 +1,476 @@
+{
+ "src/renderer/src/ui/components/compare_slider/CompareSlider.tsx": {
+  "{{before}}% before, {{after}}% after": {
+   "liczba": false
+  },
+  "After": {
+   "liczba": false
+  },
+  "Before": {
+   "liczba": false
+  },
+  "Before and after comparison": {
+   "liczba": false
+  }
+ },
+ "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_details/delete_mod_files_modal/DeleteModFilesModal.tsx": {
+  "{{count}} file has no download to reinstall, so it can only be deleted.": {
+   "liczba": true
+  },
+  "{{deleting}}, {{uninstalling}}": {
+   "liczba": false
+  },
+  "Also delete downloaded files": {
+   "liczba": false
+  },
+  "Choose which files to remove from {{mod}}": {
+   "liczba": false
+  },
+  "Delete {{count}} file": {
+   "liczba": true
+  },
+  "Download missing": {
+   "liczba": false
+  },
+  "Reinstalling will mean downloading again.": {
+   "liczba": false
+  },
+  "Reinstalling will mean downloading again. Uninstalled files can only be selected when this is ticked.": {
+   "liczba": false
+  },
+  "Remove {{file}} from your game": {
+   "liczba": false
+  },
+  "Remove mod files": {
+   "liczba": false
+  },
+  "uninstall {{count}} file": {
+   "liczba": true
+  },
+  "Uninstall {{count}} file": {
+   "liczba": true
+  }
+ },
+ "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_list/ModList.tsx": {
+  "{{loaded}} mods later... remember the game you were going to play?": {
+   "liczba": false
+  },
+  "Load more mods": {
+   "liczba": false
+  },
+  "More mods couldn't be loaded. Try again.": {
+   "liczba": false
+  },
+  "Showing {{loaded}} of {{total}} mods": {
+   "liczba": false
+  },
+  "The mods couldn't be loaded. Try again.": {
+   "liczba": false
+  }
+ },
+ "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_details/main_file_picker/MainFilePicker.tsx": {
+  "{{mod}} has {{count}} main file. Choose which you'd like to install.": {
+   "liczba": true
+  },
+  "Choose a file to install": {
+   "liczba": false
+  }
+ },
+ "src/renderer/src/extensions/browse_nexus/components/browse_mods/browse_mods_bar/BrowseModsBar.tsx": {
+  "{{total}} result": {
+   "liczba": true
+  },
+  "Thanks for your feedback": {
+   "liczba": false
+  }
+ },
+ "src/renderer/src/ui/components/edited_view_strip/EditedViewStrip.tsx": {
+  "{{view}} view has been edited": {
+   "liczba": false
+  },
+  "Save as new view": {
+   "liczba": false
+  }
+ },
+ "src/renderer/src/ui/components/table/table_column_resizer/TableColumnResizer.tsx": {
+  "{{width}} pixels": {
+   "liczba": false
+  },
+  "Resize {{name}}": {
+   "liczba": false
+  }
+ },
+ "src/renderer/src/extensions/browse_nexus/hooks/use_mod_upsell/useModUpsell.hook.tsx": {
+  "1-click in app installs are a Premium feature.\n\nFree users download through the website mod pages where ads help keep the platform running.": {
+   "liczba": false
+  },
+  "1-click in app updates are a Premium feature.\n\nFree users download through the website mod pages where ads help keep the platform running.": {
+   "liczba": false
+  },
+  "1-click update": {
+   "liczba": false
+  },
+  "Choose a file to install with Premium.": {
+   "liczba": false
+  },
+  "Install via mod page (free)": {
+   "liczba": false
+  },
+  "Skip the website and install instantly.": {
+   "liczba": false
+  },
+  "Skip the website and update instantly.": {
+   "liczba": false
+  },
+  "Unlock 1-click updates": {
+   "liczba": false
+  },
+  "Update via mod page (free)": {
+   "liczba": false
+  }
+ },
+ "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_details/main_file_picker/main_file_card/MainFileCard.tsx": {
+  "1-click install": {
+   "liczba": false
+  },
+  "File size: {{size}}": {
+   "liczba": false
+  },
+  "Manage mod": {
+   "liczba": false
+  },
+  "View more details": {
+   "liczba": false
+  }
+ },
+ "src/renderer/src/extensions/browse_nexus/util/mod_filters/adult_content/adultContent.ts": {
+  "Adult content": {
+   "liczba": false
+  },
+  "Adult content is disabled in your preferences": {
+   "liczba": false
+  },
+  "Adult content only": {
+   "liczba": false
+  },
+  "All content": {
+   "liczba": false
+  },
+  "Hide adult content": {
+   "liczba": false
+  },
+  "Log in to view adult content": {
+   "liczba": false
+  },
+  "No adult content": {
+   "liczba": false
+  },
+  "Remove adult content filter": {
+   "liczba": false
+  },
+  "Reset adult content to default": {
+   "liczba": false
+  },
+  "Show all content": {
+   "liczba": false
+  },
+  "Show only adult content": {
+   "liczba": false
+  }
+ },
+ "src/renderer/src/extensions/browse_nexus/hooks/use_browse_mods_views/useBrowseModsViews.hook.tsx": {
+  "Are you sure you want to delete \"{{name}}\"? This won't change any mods, but the view and its sort and filters will be permanently removed.": {
+   "liczba": false
+  },
+  "Discards your changes and returns this view to its defaults.": {
+   "liczba": false
+  },
+  "e.g. Most downloaded this month": {
+   "liczba": false
+  },
+  "Edit filters": {
+   "liczba": false
+  },
+  "Give your view a name. It keeps the sort and filters showing now, and saves any you change after.": {
+   "liczba": false
+  },
+  "Give your view a new name. Its sort and filters won't change.": {
+   "liczba": false
+  },
+  "Saves your current filters and sorting as a view you can return to.": {
+   "liczba": false
+  }
+ },
+ "src/renderer/src/extensions/browse_nexus/hooks/use_mod_browsing_feedback/useModBrowsingFeedback.hook.tsx": {
+  "Clear mod details": {
+   "liczba": false
+  },
+  "Couldn't find what I was looking for": {
+   "liczba": false
+  },
+  "Easy to find mods": {
+   "liczba": false
+  },
+  "Fast and responsive": {
+   "liczba": false
+  },
+  "Glad you're enjoying it": {
+   "liczba": false
+  },
+  "Help us improve browsing by telling us what went wrong.": {
+   "liczba": false
+  },
+  "Help us understand what's working by telling us what you liked.": {
+   "liczba": false
+  },
+  "Installing or updating was confusing": {
+   "liczba": false
+  },
+  "Installing without leaving Vortex": {
+   "liczba": false
+  },
+  "Not enough information to choose a mod": {
+   "liczba": false
+  },
+  "Search or filters didn't work as expected": {
+   "liczba": false
+  },
+  "Send feedback": {
+   "liczba": false
+  },
+  "Slow or unresponsive": {
+   "liczba": false
+  },
+  "Thanks for letting us know": {
+   "liczba": false
+  },
+  "Thanks! This helps us improve.": {
+   "liczba": false
+  },
+  "Useful search and filters": {
+   "liczba": false
+  }
+ },
+ "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_details/mod_gallery/ModGallery.tsx": {
+  "Compare": {
+   "liczba": false
+  }
+ },
+ "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_details/mod_menu/ModMenu.tsx": {
+  "Copy mod link": {
+   "liczba": false
+  },
+  "Couldn't copy the mod link": {
+   "liczba": false
+  },
+  "Mod link copied": {
+   "liczba": false
+  },
+  "More options": {
+   "liczba": false
+  },
+  "Report mod": {
+   "liczba": false
+  }
+ },
+ "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_details/mod_install_button/ModInstallButton.tsx": {
+  "Couldn't load this mod's files": {
+   "liczba": false
+  },
+  "This mod isn't available through Vortex. Download it from Nexus Mods instead.": {
+   "liczba": false
+  },
+  "View all main files": {
+   "liczba": false
+  }
+ },
+ "src/renderer/src/extensions/mod_management/components/plan_page/PlanDestinationDetail.tsx": {
+  "Current lockfile": {
+   "liczba": false
+  },
+  "On disk": {
+   "liczba": false
+  },
+  "Operations": {
+   "liczba": false
+  },
+  "Previous lockfile": {
+   "liczba": false
+  }
+ },
+ "src/renderer/src/extensions/mod_management/components/plan_page/PlanView.tsx": {
+  "Destination": {
+   "liczba": false
+  },
+  "No destination matches the filters": {
+   "liczba": false
+  },
+  "State": {
+   "liczba": false
+  }
+ },
+ "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_details/main_file_picker/main_file_card/file_date/FileDate.tsx": {
+  "Downloaded {{time}}": {
+   "liczba": false
+  },
+  "Installed {{time}}": {
+   "liczba": false
+  },
+  "Uploaded {{time}}": {
+   "liczba": false
+  }
+ },
+ "src/renderer/src/extensions/nexus_integration/views/endorse_mod_button/EndorseModButton.tsx": {
+  "Endorse a collection from its page": {
+   "liczba": false
+  },
+  "Log in to endorse": {
+   "liczba": false
+  }
+ },
+ "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_search_box/ModSearchBox.tsx": {
+  "Enter at least {{count}} characters to search.": {
+   "liczba": true
+  },
+  "Search mods...": {
+   "liczba": false
+  }
+ },
+ "src/renderer/src/extensions/browse_nexus/util/delete_mod_files/deleteModFiles.ts": {
+  "Failed to delete download": {
+   "liczba": false
+  }
+ },
+ "src/renderer/src/extensions/browse_nexus/util/install_nexus_file/installNexusFile.ts": {
+  "Failed to download {{name}}": {
+   "liczba": false
+  },
+  "Failed to install {{name}}": {
+   "liczba": false
+  }
+ },
+ "src/renderer/src/extensions/mod_management/components/plan_page/PlanFilters.tsx": {
+  "Filter by path": {
+   "liczba": false
+  }
+ },
+ "src/renderer/src/extensions/browse_nexus/components/browse_mods/load_more_feedback/LoadMoreFeedback.tsx": {
+  "How's the browsing experience?": {
+   "liczba": false
+  },
+  "I don't like it": {
+   "liczba": false
+  },
+  "I like it": {
+   "liczba": false
+  }
+ },
+ "src/renderer/src/extensions/category_management/index.ts": {
+  "Manage categories": {
+   "liczba": false
+  }
+ },
+ "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_details/mod_comments_coming_soon/ModCommentsComingSoon.tsx": {
+  "Mod comments aren't available in Vortex yet": {
+   "liczba": false
+  },
+  "View comments": {
+   "liczba": false
+  },
+  "You can still view comments on the Nexus Mods website.": {
+   "liczba": false
+  }
+ },
+ "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_details/mod_install_button/mod_options_split_button/ModOptionsSplitButton.tsx": {
+  "Mod options": {
+   "liczba": false
+  }
+ },
+ "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_list_empty_state/ModListEmptyState.tsx": {
+  "Mods without mod manager support or using legacy requirements aren’t included.": {
+   "liczba": false
+  },
+  "No mods match \"{{search}}\"": {
+   "liczba": false
+  },
+  "No mods match your filters": {
+   "liczba": false
+  },
+  "No mods to show for {{game}}": {
+   "liczba": false
+  },
+  "No mods to show for this game": {
+   "liczba": false
+  },
+  "None have been added yet, or the ones that exist can't be shown in Vortex.": {
+   "liczba": false
+  },
+  "Remove {{count}} filters": {
+   "liczba": true
+  },
+  "Remove 1 filter": {
+   "liczba": false
+  },
+  "Search on website": {
+   "liczba": false
+  },
+  "That's every mod Vortex can show for this search.": {
+   "liczba": false
+  },
+  "That's every mod Vortex can show for this view.": {
+   "liczba": false
+  },
+  "Try a different search or remove filters.": {
+   "liczba": false
+  },
+  "Try a different search.": {
+   "liczba": false
+  },
+  "Try removing some filters.": {
+   "liczba": false
+  },
+  "You've reached the end": {
+   "liczba": false
+  }
+ },
+ "src/renderer/src/extensions/mod_management/components/plan_page/PlanPage.tsx": {
+  "Plan": {
+   "liczba": false
+  }
+ },
+ "src/renderer/src/extensions/browse_nexus/util/mod_filters/time_range/timeRange.ts": {
+  "Reset date to default": {
+   "liczba": false
+  }
+ },
+ "src/renderer/src/extensions/settings_interface/SettingsInterface.tsx": {
+  "Show game artwork": {
+   "liczba": false
+  },
+  "Show the open game's artwork behind Vortex.": {
+   "liczba": false
+  }
+ },
+ "src/renderer/src/extensions/browse_nexus/hooks/use_delete_mod_files/useDeleteModFiles.hook.tsx": {
+  "There are no files of this mod for Vortex to remove.": {
+   "liczba": false
+  }
+ },
+ "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_details/main_file_picker/other_files/OtherFiles.tsx": {
+  "You have {{count}} archived file downloaded:": {
+   "liczba": true
+  },
+  "You have {{count}} miscellaneous file downloaded:": {
+   "liczba": true
+  },
+  "You have {{count}} old version downloaded:": {
+   "liczba": true
+  },
+  "You have {{count}} optional file downloaded:": {
+   "liczba": true
+  },
+  "You have {{count}} update file downloaded:": {
+   "liczba": true
+  }
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "premium_upsell": {
+  "benefits": {
+   "ad_free": "Brak reklam na zawsze, nawet jeśli później zrezygnujesz",
+   "collections": "Instalacja kolekcji jednym kliknięciem",
+   "downloads": "Pobieranie i aktualizacje modów jednym kliknięciem w aplikacji",
+   "speed": "Pobieranie bez ograniczenia prędkości"
+  },
+  "benefits_title": "Z Premium otrzymujesz:",
+  "unlock": "Odblokuj instalację jednym kliknięciem"
+ }
+}

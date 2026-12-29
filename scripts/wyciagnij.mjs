@@ -32,6 +32,10 @@ const WLASCIWOSCI = new Set([
 // "name" tylko w definicjach kolumn tabel (obiekt ma placement / calc / isToggleable).
 const KOLUMNY = new Set(["placement", "calc", "isToggleable", "isSortable", "edit"]);
 
+// Pliki z własnym t(), które dokleja przestrzeń nazw („title” → „profile_management:tierZero.title”) — tłumaczenie
+// tych kluczy jest w teksty/pl-locales.json.
+const POMIJANE = new Set(["confirmTierZero.ts"]);
+
 const wyniki = new Map();
 
 function dodaj(tekst, plik, zrodlo, liczba = false) {
@@ -125,7 +129,7 @@ function pliki(dir) {
     if (["node_modules", "dist", "build", "__tests__", "__mocks__", "test", "tests"].includes(e.name)) continue;
     const p = path.join(dir, e.name);
     if (e.isDirectory()) out.push(...pliki(p));
-    else if (/\.tsx?$/.test(e.name) && !/\.(test|spec|d|demo|stories)\.tsx?$/.test(e.name)) out.push(p);
+    else if (/\.tsx?$/.test(e.name) && !/\.(test|spec|d|demo|stories)(\.\w+)?\.tsx?$/.test(e.name) && !POMIJANE.has(e.name)) out.push(p);
   }
   return out;
 }

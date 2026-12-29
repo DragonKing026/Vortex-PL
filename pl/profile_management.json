@@ -1,0 +1,9 @@
+{
+ "tierZero": {
+  "cancel": "Anuluj",
+  "dontAskAgain": "Nie pytaj ponownie",
+  "manage": "Zarządzaj",
+  "title": "Eksperymentalna obsługa gry",
+  "warning": "Dodanie gry poziomu 0 (Tier 0) jest eksperymentalne i nie zapewnia obsługi wszystkich funkcji. Możesz instalować mody, ale nie możesz pobierać ani instalować kolekcji."
+ }
+}

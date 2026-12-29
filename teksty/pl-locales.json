@@ -335,11 +335,280 @@
    "preview": "Pliki zostaną zainstalowane do:",
    "useAsDefault": "Używaj tego folderu dla kolejnych modów tej gry",
    "dontAskAgain": "Nie pytaj ponownie",
-   "useForAll_0": "Użyj tego folderu dla wszystkich pozostałych modów (jeszcze {{count}})",
+   "useForAll_0": "Użyj tego folderu dla pozostałego moda (jeszcze {{count}})",
    "useForAll_1": "Użyj tego folderu dla wszystkich pozostałych modów (jeszcze {{count}})",
    "useForAll_2": "Użyj tego folderu dla wszystkich pozostałych modów (jeszcze {{count}})",
    "cancel": "Anuluj",
-   "install": "Zainstaluj"
+   "install": "Zainstaluj",
+   "modFiles": "Pliki moda",
+   "gameFolderTree": "Zainstaluj w",
+   "noGameFolder": "Nie udało się znaleźć folderu gry. Nadal możesz zainstalować pliki bezpośrednio w folderze gry lub w nowym folderze.",
+   "gameFolderFailed": "Nie udało się odczytać folderu gry.",
+   "directoryFailed": "Nie udało się odczytać katalogu.",
+   "renameFolder": "Zmień nazwę",
+   "deleteFolder": "Usuń",
+   "folderName": "Nazwa folderu",
+   "folderNameEmpty": "Wpisz nazwę folderu.",
+   "folderNameDot": "Folder nie może mieć nazwy \".\" ani \"..\".",
+   "folderNameTrailingDot": "Nazwa folderu nie może kończyć się kropką.",
+   "folderNameInvalidCharacter": "Nazwa folderu nie może zawierać żadnego z tych znaków: \\ / : * ? \" < > |",
+   "folderNameTaken": "Folder lub plik o tej nazwie już tutaj istnieje.",
+   "selectDirectory": "Wybierz folder instalacji, a nie plik.",
+   "result": "Pliki zostaną zainstalowane w:",
+   "checking": "Sprawdzanie, które pliki zostałyby zastąpione...",
+   "statusIncomplete": "Nie udało się sprawdzić części plików gry, więc plik, który zastępuje inny lub powoduje konflikt z modem, może być oznaczony jako nowy.",
+   "statusNew": "Nowy",
+   "statusReplacesGameFile": "Zastępuje plik gry",
+   "statusReplacesOwnFile": "Zastępuje plik tego moda",
+   "statusConflictsWithMod": "Konflikt z modem {{mod}}",
+   "useForAll": "Użyj tego folderu dla wszystkich pozostałych modów (jeszcze {{count}})"
+  },
+  "modsTable": {
+   "label": "Mody",
+   "noResults": "Żaden mod nie pasuje do wyszukiwania",
+   "columns": {
+    "name": "Nazwa",
+    "actions": "Akcje",
+    "status": "Stan",
+    "version": "Wersja",
+    "author": "Autor",
+    "archiveName": "Nazwa archiwum",
+    "modSize": "Rozmiar moda",
+    "category": "Kategoria",
+    "modType": "Typ moda",
+    "source": "Źródło",
+    "collection": "Kolekcja",
+    "installTime": "Czas instalacji",
+    "enabledTime": "Czas włączenia",
+    "downloadTime": "Czas pobrania"
+   },
+   "values": {
+    "unknown": "Nieznany",
+    "notInstalled": "Niezainstalowany",
+    "never": "Nigdy"
+   },
+   "groups": {
+    "neverInstalled": "Nigdy nie zainstalowano",
+    "uninstalled": "Odinstalowany",
+    "installing": "Instalowanie",
+    "enabled": "Włączony",
+    "disabled": "Wyłączony",
+    "updateAvailable": "Dostępna aktualizacja",
+    "upToDate": "Aktualny",
+    "noCollection": "Brak kolekcji",
+    "noAuthor": "Brak autora",
+    "noArchiveName": "Brak nazwy archiwum",
+    "noCategory": "Brak kategorii",
+    "noModType": "Brak typu moda",
+    "noSource": "Brak źródła",
+    "noValue": "Brak wartości"
+   },
+   "views": {
+    "all": "Wszystkie mody",
+    "status": "Stan",
+    "updates": "Aktualizacje",
+    "categories": "Kategorie",
+    "collections": "Kolekcje"
+   },
+   "toolbar": {
+    "views": "Widoki",
+    "giveFeedback": "Prześlij opinię",
+    "viewOptions": "Opcje widoku",
+    "search": "Szukaj",
+    "editViewOptions": "Edytuj opcje widoku"
+   },
+   "displayOptions": {
+    "groupBy": "Grupuj według",
+    "noGrouping": "Brak",
+    "toggleColumns": "Pokaż/ukryj kolumny"
+   },
+   "selection": {
+    "count": "Zaznaczono {{count}} elementów",
+    "count_0": "Zaznaczono {{count}} element",
+    "count_1": "Zaznaczono {{count}} elementy",
+    "count_2": "Zaznaczono {{count}} elementów",
+    "enabled": "Zaznaczone mody włączone",
+    "actions": "Działania dla zaznaczonych modów"
+   },
+   "version": {
+    "defaultVariant": "domyślny",
+    "switchVersion": "Przełącz wersję lub wariant",
+    "versions": "Wersje",
+    "removeVersion": "Usuń wersję"
+   },
+   "update": {
+    "updateTo": "Aktualizuj do {{version}}",
+    "sourceUnknown": {
+     "title": "Nieznane źródło moda",
+     "body": "Vortex nie wie, skąd pochodzi ten mod, więc nie może sprawdzić aktualizacji."
+    },
+    "notIdentified": {
+     "title": "Nie rozpoznano moda",
+     "body": "Vortex nie może rozpoznać tego moda, więc niektóre funkcje, w tym sprawdzanie aktualizacji i dodawanie go do kolekcji, nie będą działać."
+    },
+    "chooseFile": {
+     "title": "Wybierz plik aktualizacji",
+     "body": "Vortex nie może automatycznie ustalić właściwej aktualizacji."
+    }
+   },
+   "collectionRevision": {
+    "updateTo": "Aktualizuj do {{revision}}"
+   },
+   "changelog": {
+    "view": "Pokaż listę zmian",
+    "title": "Lista zmian",
+    "newestVersion": "Najnowsza wersja",
+    "loading": "Wczytywanie listy zmian",
+    "loadFailed": "Nie udało się wczytać listy zmian",
+    "noneForRevision": "Brak listy zmian dla tej rewizji"
+   },
+   "rowActions": {
+    "installDescription": "Instaluje mod w grze, gdzie można go włączyć lub wyłączyć.",
+    "installing": "Instalowanie…",
+    "uninstalling": "Odinstalowywanie…",
+    "installMod": "Zainstaluj {{name}}",
+    "enabled": "{{name}} — włączony",
+    "menu": "Działania: {{name}}"
+   },
+   "cancel": "Anuluj",
+   "actions": {
+    "addToCollection": "Dodaj do kolekcji",
+    "removeFromCollection": "Usuń z kolekcji",
+    "install": "Zainstaluj",
+    "unpack": "Rozpakuj (bez zmian)",
+    "reinstall": "Zainstaluj ponownie",
+    "uninstall": "Odinstaluj",
+    "removeRelated": "Usuń powiązane",
+    "remove": "Usuń",
+    "checkForUpdates": "Sprawdź aktualizacje",
+    "applyCollectionRules": "Zastosuj reguły kolekcji",
+    "editCollection": "Edytuj kolekcję",
+    "manageFileConflicts": "Zarządzaj konfliktami plików",
+    "installRecommendations": "Zainstaluj zalecane",
+    "openInFileManager": "Otwórz w menedżerze plików",
+    "openArchive": "Otwórz archiwum",
+    "openOnNexusMods": "Otwórz w Nexus Mods",
+    "combine": "Połącz",
+    "track": "Obserwuj",
+    "untrack": "Przestań obserwować",
+    "refreshContent": "Odśwież zawartość",
+    "fixMissingIds": "Uzupełnij brakujące identyfikatory",
+    "generateModReport": "Wygeneruj raport o modzie"
+   },
+   "collectionGroup": {
+    "view": "Pokaż kolekcję",
+    "remove": "Usuń"
+   },
+   "collectionHoverCard": {
+    "modCount": "{{count}} modów",
+    "modCount_0": "{{count}} mod",
+    "modCount_1": "{{count}} mody",
+    "modCount_2": "{{count}} modów"
+   },
+   "disableShared": {
+    "title": "Wyłączyć mody?",
+    "shared": "{{count}} modów występuje też w: {{collections}}",
+    "shared_0": "{{count}} mod występuje też w: {{collections}}",
+    "shared_1": "{{count}} mody występują też w: {{collections}}",
+    "shared_2": "{{count}} modów występuje też w: {{collections}}",
+    "caution": "Ich wyłączenie może wpłynąć na te kolekcje. Pozostaw wspólne mody włączone, aby uniknąć problemów.",
+    "keepShared": "Pozostaw wspólne mody włączone",
+    "disableAll": "Wyłącz wszystkie mody"
+   },
+   "deleteView": {
+    "body": "Czy na pewno chcesz usunąć widok \"{{name}}\"? Nie usunie to żadnych modów, ale widok i jego ustawienia zostaną trwale usunięte."
+   },
+   "viewName": {
+    "createIntro": "Nadaj widokowi nazwę. Zachowa on bieżące filtry, sortowanie, grupowanie i kolumny oraz zapisze ich późniejsze zmiany.",
+    "renameIntro": "Nadaj widokowi nową nazwę. Kolumny, grupowanie i filtry się nie zmienią.",
+    "placeholder": "np. Widok autorów"
+   },
+   "properties": {
+    "label": "Właściwości",
+    "general": "Ogólne",
+    "advanced": "Zaawansowane",
+    "toggle": "Właściwości",
+    "manageCategories": "Zarządzaj kategoriami",
+    "open": "Właściwości",
+    "noSelection": "Zaznacz mod, aby zobaczyć jego właściwości",
+    "count": "Zaznaczono {{count}} modów",
+    "count_0": "Zaznaczono {{count}} mod",
+    "count_1": "Zaznaczono {{count}} mody",
+    "count_2": "Zaznaczono {{count}} modów",
+    "byAuthor": "autor: {{author}}",
+    "adult": "Dla dorosłych",
+    "showDescription": "Pokaż opis",
+    "copy": "Kopiuj: {{label}}",
+    "copied": "Skopiowano do schowka",
+    "copyFailed": "Nie udało się skopiować do schowka",
+    "category": "Kategoria",
+    "categoryHint": "Zmień kategorię tego moda, aby uporządkować listę modów. Nie wpłynie to na jego kategorię w serwisie.",
+    "categoryHint_0": "Zmień kategorię tego moda, aby uporządkować listę modów. Nie wpłynie to na jego kategorię w serwisie.",
+    "categoryHint_1": "Zmień kategorię tych modów, aby uporządkować listę modów. Nie wpłynie to na ich kategorię w serwisie.",
+    "categoryHint_2": "Zmień kategorię tych modów, aby uporządkować listę modów. Nie wpłynie to na ich kategorię w serwisie.",
+    "notes": "Notatki",
+    "notesHint": "Dodaj do tego moda własne notatki, aby nie zgubić ważnych informacji. Widzisz je tylko ty.",
+    "notesHint_0": "Dodaj do tego moda własne notatki, aby nie zgubić ważnych informacji. Widzisz je tylko ty.",
+    "notesHint_1": "Dodaj do tych modów własne notatki, aby nie zgubić ważnych informacji. Widzisz je tylko ty.",
+    "notesHint_2": "Dodaj do tych modów własne notatki, aby nie zgubić ważnych informacji. Widzisz je tylko ty.",
+    "source": "Źródło",
+    "sourceHint": "Miejsce, z którego pochodzi ten mod. Vortex sprawdza tam aktualizacje.",
+    "sourceHint_0": "Miejsce, z którego pochodzi ten mod. Vortex sprawdza tam aktualizacje.",
+    "sourceHint_1": "Miejsce, z którego pochodzą te mody. Vortex sprawdza tam aktualizacje.",
+    "sourceHint_2": "Miejsce, z którego pochodzą te mody. Vortex sprawdza tam aktualizacje.",
+    "website": "Strona internetowa",
+    "websiteInvalid": "Wpisz pełny adres, na przykład https://example.com",
+    "invalid": "Wpisz prawidłową wartość",
+    "openWebsite": "Otwórz w przeglądarce",
+    "various": "Różne",
+    "none": "Brak",
+    "modType": "Typ moda",
+    "modTypeHint": "Określa, gdzie i jak mod jest wdrażany. Pozostaw ustawienie „Domyślny”, chyba że wiesz, że mod wymaga innego.",
+    "modTypeDefault": "Domyślny",
+    "deploysTo": "Wdraża do",
+    "modTypeId": "Identyfikator typu moda",
+    "gameSection": "Sekcja gry",
+    "gameSectionHint": "Gra w serwisie Nexus Mods, z której pochodzi ten mod. Zmień ją tylko wtedy, gdy mod został pobrany z sekcji innej gry, aby Vortex mógł znaleźć jego aktualizacje.",
+    "version": "Wersja",
+    "installTime": "Zainstalowano",
+    "downloadTime": "Pobrano",
+    "enabledTime": "Włączono",
+    "nexusModId": "Identyfikator Nexus Mods",
+    "nexusCollectionId": "Identyfikator kolekcji Nexus Mods",
+    "notPublished": "Nieopublikowany",
+    "collections": "Kolekcje",
+    "archiveName": "Nazwa archiwum",
+    "variant": "Wariant",
+    "nexusFileId": "Identyfikator pliku Nexus Mods"
+   },
+   "filters": {
+    "filter": "Filtr",
+    "status": "Stan",
+    "enabled": "Włączony",
+    "disabled": "Wyłączony",
+    "uninstalled": "Odinstalowany",
+    "comingSoon": "Więcej filtrów wkrótce...",
+    "resetCount": "Przywróć domyślne ustawienia {{count}} filtrów",
+    "resetCount_0": "Przywróć domyślne ustawienie {{count}} filtra",
+    "resetCount_1": "Przywróć domyślne ustawienia {{count}} filtrów",
+    "resetCount_2": "Przywróć domyślne ustawienia {{count}} filtrów",
+    "resetStatus": "Przywróć domyślny stan",
+    "clearStatus": "Wyczyść filtr stanu",
+    "statusCount": "{{count}} rodzajów stanu",
+    "statusCount_0": "{{count}} rodzaj stanu",
+    "statusCount_1": "{{count}} rodzaje stanu",
+    "statusCount_2": "{{count}} rodzajów stanu",
+    "noResults": "Żaden mod nie pasuje do filtrów"
+   },
+   "editedView": {
+    "resetHint": "Odrzuca zmiany i przywraca domyślne ustawienia tego widoku.",
+    "saveHint": "Zapisuje bieżące filtry, sortowanie, grupowanie i kolumny jako widok, do którego możesz wrócić."
+   }
+  },
+  "modsDropTarget": {
+   "title": "Upuść pliki, aby dodać mody",
+   "archives": "Archiwa (.zip, .rar, .7z) są dodawane do listy jako mody.",
+   "files": "Pojedyncze pliki i foldery są przed dodaniem pakowane w mody."
   }
  },
  "support_bundle": {
@@ -360,6 +629,27 @@
     "close": "Zamknij",
     "tryAgain": "Spróbuj ponownie"
    }
+  }
+ },
+ "nexus_integration": {
+  "premium_upsell": {
+   "benefits_title": "Z Premium otrzymujesz:",
+   "benefits": {
+    "downloads": "Pobieranie i aktualizacje modów jednym kliknięciem w aplikacji",
+    "collections": "Instalacja kolekcji jednym kliknięciem",
+    "speed": "Pobieranie bez ograniczenia prędkości",
+    "ad_free": "Brak reklam na zawsze, nawet jeśli później zrezygnujesz"
+   },
+   "unlock": "Odblokuj instalację jednym kliknięciem"
+  }
+ },
+ "profile_management": {
+  "tierZero": {
+   "title": "Eksperymentalna obsługa gry",
+   "warning": "Dodanie gry poziomu 0 (Tier 0) jest eksperymentalne i nie zapewnia obsługi wszystkich funkcji. Możesz instalować mody, ale nie możesz pobierać ani instalować kolekcji.",
+   "dontAskAgain": "Nie pytaj ponownie",
+   "cancel": "Anuluj",
+   "manage": "Zarządzaj"
   }
  }
 }

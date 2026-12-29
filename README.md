@@ -1,7 +1,8 @@
 # Vortex-PL
 
 Polskie tłumaczenie interfejsu menedżera modów [Vortex](https://github.com/Nexus-Mods/Vortex) (Nexus Mods) dla wersji 2.x.
-Tłumaczenie powstało od zera dla Vortexa 2.11.0 — teksty wyciągnięte bezpośrednio z kodu, pojęcia ujednolicone w
+Tłumaczenie powstało od zera dla Vortexa 2.11.0, a obecna wersja obejmuje Vortexa 2.12.0.
+Teksty wyciągnięte są bezpośrednio z kodu, a pojęcia ujednolicone w
 [SLOWNIK.md](SLOWNIK.md).
 
 ## Instalacja (Linux, VortexLinux / Windows)
@@ -44,7 +45,7 @@ node scripts/sprawdz.mjs        # pełna kontrola pl/common.json; WSZYSTKO=1 pok
 ```
 
 Przy aktualizacji zachowaj stare części (`git mv` do `teksty/czesci/<wersja>/` albo scal do jednej) — `paczka.mjs` składa
-wszystkie `teksty/czesci/pl-*.json`. Kod Vortexa (`vortex-src/`) nie jest w repo: `git clone --depth 1 --branch v2.11.0
+wszystkie `teksty/czesci/pl-*.json`. Kod Vortexa (`vortex-src/`) nie jest w repo: `git clone --depth 1 --branch v2.12.0
 https://github.com/Nexus-Mods/Vortex.git vortex-src`.
 
 ## Pliki
