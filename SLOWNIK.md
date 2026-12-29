@@ -116,3 +116,15 @@ Teksty oznaczone `"liczba": true` dostają cztery wpisy (format i18next v3, pols
 | Vortex (odmiana) | Vortexa, w Vortexie | „Zamknij Vortexa” |
 | enable / disable wstawiane w zdanie (`{{enable}}`) | włączyć / wyłączyć | bezokolicznik; przycisk „Enable” = „Włącz” |
 | `<None>`, `<No category>` … | `<Brak>`, `<Brak kategorii>` … | tłumaczyć — to tekst, nie znacznik |
+
+## Pojęcia ustalone przy tłumaczeniu 2.12.0
+
+| Angielski | Polski | Uwagi |
+| --- | --- | --- |
+| view (listy modów) | widok | |
+| adult content | treści dla dorosłych | |
+| main / optional / miscellaneous / old file | plik główny / opcjonalny / z kategorii „różne” / stara wersja | kategorie plików na Nexus Mods |
+| 1-click install / update | instalacja / aktualizacja jednym kliknięciem | |
+| website (Nexus Mods) | serwis | „w serwisie Nexus Mods” |
+| lockfile | plik blokady | |
+| Tier 0 | poziom 0 (Tier 0) | eksperymentalna obsługa gry |

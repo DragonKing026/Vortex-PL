@@ -361,6 +361,13 @@
   "zrodlo": "wlasciwosc",
   "liczba": false
  },
+ "{{before}}% before, {{after}}% after": {
+  "pliki": [
+   "src/renderer/src/ui/components/compare_slider/CompareSlider.tsx"
+  ],
+  "zrodlo": "t",
+  "liczba": false
+ },
  "{{collectionName}} update": {
   "pliki": [
    "src/renderer/src/extensions/collections/views/InstallDialog/InstallChangelogDialog.tsx"
@@ -417,9 +424,9 @@
   "zrodlo": "t",
   "liczba": true
  },
- "{{count}} items selected": {
+ "{{count}} file has no download to reinstall, so it can only be deleted.": {
   "pliki": [
-   "src/renderer/src/extensions/mod_management/components/mods_table_switch/ModsTableSwitch.tsx"
+   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_details/delete_mod_files_modal/DeleteModFilesModal.tsx"
   ],
   "zrodlo": "t",
   "liczba": true
@@ -434,20 +441,6 @@
  "{{count}} mod could not be installed": {
   "pliki": [
    "src/renderer/src/extensions/collections/views/InstallDialog/InstallFinishedDialog.tsx"
-  ],
-  "zrodlo": "t",
-  "liczba": true
- },
- "{{count}} mods": {
-  "pliki": [
-   "src/renderer/src/extensions/mod_management/components/collection_hover_card/CollectionHoverCard.tsx"
-  ],
-  "zrodlo": "t",
-  "liczba": true
- },
- "{{count}} mods are shared with: {{collections}}": {
-  "pliki": [
-   "src/renderer/src/extensions/mod_management/components/disable_shared_mods_modal/DisableSharedModsModal.tsx"
   ],
   "zrodlo": "t",
   "liczba": true
@@ -469,6 +462,13 @@
  "{{count}} unresolved conflicts": {
   "pliki": [
    "extensions/mod-dependency-manager/src/index.tsx"
+  ],
+  "zrodlo": "t",
+  "liczba": false
+ },
+ "{{deleting}}, {{uninstalling}}": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_details/delete_mod_files_modal/DeleteModFilesModal.tsx"
   ],
   "zrodlo": "t",
   "liczba": false
@@ -536,12 +536,26 @@
   "zrodlo": "t",
   "liczba": false
  },
+ "{{loaded}} mods later... remember the game you were going to play?": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_list/ModList.tsx"
+  ],
+  "zrodlo": "t",
+  "liczba": false
+ },
  "{{master}} is a master and {{regular}} isn't": {
   "pliki": [
    "src/renderer/src/extensions/gamebryo_plugin_management/autosort.ts"
   ],
   "zrodlo": "t",
   "liczba": false
+ },
+ "{{mod}} has {{count}} main file. Choose which you'd like to install.": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_details/main_file_picker/MainFilePicker.tsx"
+  ],
+  "zrodlo": "t",
+  "liczba": true
  },
  "{{modName}} has unsolved dependencies that could not be found automatically. ": {
   "pliki": [
@@ -560,20 +574,6 @@
  "{{name}} (Current)": {
   "pliki": [
    "src/renderer/src/extensions/collections/views/InstallDialog/InstallStartDialog.tsx"
-  ],
-  "zrodlo": "t",
-  "liczba": false
- },
- "{{name}} actions": {
-  "pliki": [
-   "src/renderer/src/extensions/mod_management/components/mods_table_switch/ModsTableSwitch.tsx"
-  ],
-  "zrodlo": "t",
-  "liczba": false
- },
- "{{name}} enabled": {
-  "pliki": [
-   "src/renderer/src/extensions/mod_management/components/mods_table_switch/ModsTableSwitch.tsx"
   ],
   "zrodlo": "t",
   "liczba": false
@@ -694,12 +694,26 @@
   "zrodlo": "t",
   "liczba": false
  },
- "{{total}} results": {
+ "{{total}} result": {
   "pliki": [
    "src/renderer/src/extensions/browse_nexus/components/browse_mods/browse_mods_bar/BrowseModsBar.tsx"
   ],
   "zrodlo": "t",
   "liczba": true
+ },
+ "{{view}} view has been edited": {
+  "pliki": [
+   "src/renderer/src/ui/components/edited_view_strip/EditedViewStrip.tsx"
+  ],
+  "zrodlo": "t",
+  "liczba": false
+ },
+ "{{width}} pixels": {
+  "pliki": [
+   "src/renderer/src/ui/components/table/table_column_resizer/TableColumnResizer.tsx"
+  ],
+  "zrodlo": "t",
+  "liczba": false
  },
  "*crickets chirp*": {
   "pliki": [
@@ -800,20 +814,6 @@
   "zrodlo": "t",
   "liczba": false
  },
- "1 mod": {
-  "pliki": [
-   "src/renderer/src/extensions/mod_management/components/collection_hover_card/CollectionHoverCard.tsx"
-  ],
-  "zrodlo": "t",
-  "liczba": false
- },
- "1 mod is shared with: {{collections}}": {
-  "pliki": [
-   "src/renderer/src/extensions/mod_management/components/disable_shared_mods_modal/DisableSharedModsModal.tsx"
-  ],
-  "zrodlo": "t",
-  "liczba": false
- },
  "1 unresolved conflict": {
   "pliki": [
    "extensions/mod-dependency-manager/src/index.tsx"
@@ -823,7 +823,36 @@
  },
  "1 year": {
   "pliki": [
-   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_filters/ModFilters.tsx"
+   "src/renderer/src/extensions/browse_nexus/util/mod_filters/time_range/timeRange.ts"
+  ],
+  "zrodlo": "t",
+  "liczba": false
+ },
+ "1-click in app installs are a Premium feature.\n\nFree users download through the website mod pages where ads help keep the platform running.": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/hooks/use_mod_upsell/useModUpsell.hook.tsx"
+  ],
+  "zrodlo": "t",
+  "liczba": false
+ },
+ "1-click in app updates are a Premium feature.\n\nFree users download through the website mod pages where ads help keep the platform running.": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/hooks/use_mod_upsell/useModUpsell.hook.tsx"
+  ],
+  "zrodlo": "t",
+  "liczba": false
+ },
+ "1-click install": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_details/main_file_picker/main_file_card/MainFileCard.tsx",
+   "src/renderer/src/extensions/browse_nexus/hooks/use_mod_upsell/useModUpsell.hook.tsx"
+  ],
+  "zrodlo": "t",
+  "liczba": false
+ },
+ "1-click update": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/hooks/use_mod_upsell/useModUpsell.hook.tsx"
   ],
   "zrodlo": "t",
   "liczba": false
@@ -838,7 +867,7 @@
  },
  "14 days": {
   "pliki": [
-   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_filters/ModFilters.tsx"
+   "src/renderer/src/extensions/browse_nexus/util/mod_filters/time_range/timeRange.ts"
   ],
   "zrodlo": "t",
   "liczba": false
@@ -852,21 +881,21 @@
  },
  "24 hours": {
   "pliki": [
-   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_filters/ModFilters.tsx"
+   "src/renderer/src/extensions/browse_nexus/util/mod_filters/time_range/timeRange.ts"
   ],
   "zrodlo": "t",
   "liczba": false
  },
  "28 days": {
   "pliki": [
-   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_filters/ModFilters.tsx"
+   "src/renderer/src/extensions/browse_nexus/util/mod_filters/time_range/timeRange.ts"
   ],
   "zrodlo": "t",
   "liczba": false
  },
  "7 days": {
   "pliki": [
-   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_filters/ModFilters.tsx"
+   "src/renderer/src/extensions/browse_nexus/util/mod_filters/time_range/timeRange.ts"
   ],
   "zrodlo": "t",
   "liczba": false
@@ -904,13 +933,6 @@
    "src/renderer/src/extensions/mod_management/texts.ts"
   ],
   "zrodlo": "t",
-  "liczba": false
- },
- "A different game extension is currently managing that game directory.": {
-  "pliki": [
-   "src/renderer/src/extensions/profile_management/index.ts"
-  ],
-  "zrodlo": "wlasciwosc",
   "liczba": false
  },
  "A DLL failed to load. This usually happens because an Antivirus tool has incorrectly quarantined or locked it.": {
@@ -1050,8 +1072,7 @@
  },
  "Abstained": {
   "pliki": [
-   "src/renderer/src/extensions/collections/views/CollectionPageView/CollectionOverview.tsx",
-   "src/renderer/src/extensions/nexus_integration/views/EndorseModButton.tsx"
+   "src/renderer/src/extensions/collections/views/CollectionPageView/CollectionOverview.tsx"
   ],
   "zrodlo": "t",
   "liczba": false
@@ -1123,8 +1144,7 @@
  },
  "Actions": {
   "pliki": [
-   "src/renderer/src/controls/Table.tsx",
-   "src/renderer/src/extensions/mod_management/components/mods_table_switch/ModsTableSwitch.tsx"
+   "src/renderer/src/controls/Table.tsx"
   ],
   "zrodlo": "t",
   "liczba": false
@@ -1269,13 +1289,6 @@
   "zrodlo": "wlasciwosc",
   "liczba": false
  },
- "Add to Collection": {
-  "pliki": [
-   "src/renderer/src/extensions/mod_management/hooks/use_mod_actions/useModActions.hook.tsx"
-  ],
-  "zrodlo": "wlasciwosc",
-  "liczba": false
- },
  "Add to Collection...": {
   "pliki": [
    "src/renderer/src/extensions/collections/index.ts",
@@ -1362,6 +1375,27 @@
   "zrodlo": "t",
   "liczba": false
  },
+ "Adult content": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/util/mod_filters/adult_content/adultContent.ts"
+  ],
+  "zrodlo": "t",
+  "liczba": false
+ },
+ "Adult content is disabled in your preferences": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/util/mod_filters/adult_content/adultContent.ts"
+  ],
+  "zrodlo": "t",
+  "liczba": false
+ },
+ "Adult content only": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/util/mod_filters/adult_content/adultContent.ts"
+  ],
+  "zrodlo": "t",
+  "liczba": false
+ },
  "Adult content warning": {
   "pliki": [
    "src/renderer/src/extensions/browse_nexus/hooks/use_add_collection/useAddCollection.hook.ts"
@@ -1384,6 +1418,13 @@
   "zrodlo": "t",
   "liczba": false
  },
+ "After": {
+  "pliki": [
+   "src/renderer/src/ui/components/compare_slider/CompareSlider.tsx"
+  ],
+  "zrodlo": "t",
+  "liczba": false
+ },
  "after (suggested)": {
   "pliki": [
    "extensions/mod-dependency-manager/src/views/ConflictEditor.tsx"
@@ -1398,18 +1439,18 @@
   "zrodlo": "t",
   "liczba": false
  },
+ "All content": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/util/mod_filters/adult_content/adultContent.ts"
+  ],
+  "zrodlo": "t",
+  "liczba": false
+ },
  "All downloads": {
   "pliki": [
    "src/renderer/src/views/layout/menu/components/DownloadsMenuContent.tsx"
   ],
   "zrodlo": "t",
-  "liczba": false
- },
- "All mods": {
-  "pliki": [
-   "src/renderer/src/extensions/mod_management/util/mods_table_views/modsTableViews.ts"
-  ],
-  "zrodlo": "wlasciwosc",
   "liczba": false
  },
  "All supported games": {
@@ -1421,7 +1462,7 @@
  },
  "All time": {
   "pliki": [
-   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_filters/ModFilters.tsx"
+   "src/renderer/src/extensions/browse_nexus/util/mod_filters/time_range/timeRange.ts"
   ],
   "zrodlo": "t",
   "liczba": false
@@ -1488,6 +1529,13 @@
  "Already updating": {
   "pliki": [
    "src/renderer/src/extensions/collections/views/CollectionTile/index.tsx"
+  ],
+  "zrodlo": "t",
+  "liczba": false
+ },
+ "Also delete downloaded files": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_details/delete_mod_files_modal/DeleteModFilesModal.tsx"
   ],
   "zrodlo": "t",
   "liczba": false
@@ -1711,13 +1759,6 @@
   "zrodlo": "wlasciwosc",
   "liczba": false
  },
- "Apply collection rules": {
-  "pliki": [
-   "src/renderer/src/extensions/mod_management/hooks/use_mod_actions/useModActions.hook.tsx"
-  ],
-  "zrodlo": "wlasciwosc",
-  "liczba": false
- },
  "Apply Collection Rules": {
   "pliki": [
    "src/renderer/src/extensions/collections/index.ts",
@@ -1812,13 +1853,6 @@
   "zrodlo": "t",
   "liczba": false
  },
- "Archive name": {
-  "pliki": [
-   "src/renderer/src/extensions/mod_management/hooks/use_mods_table_data_columns/useModsTableDataColumns.hook.tsx"
-  ],
-  "zrodlo": "t",
-  "liczba": false
- },
  "Archive Name": {
   "pliki": [
    "src/renderer/src/extensions/mod_management/views/ModList.tsx"
@@ -1831,13 +1865,6 @@
    "src/renderer/src/extensions/extension_manager/index.ts"
   ],
   "zrodlo": "wlasciwosc",
-  "liczba": false
- },
- "Archives (.zip, .rar, .7z) are added as mods to your list.": {
-  "pliki": [
-   "src/renderer/src/extensions/mod_management/components/mods_drop_target/ModsDropTarget.tsx"
-  ],
-  "zrodlo": "t",
   "liczba": false
  },
  "ARCtool has failed.": {
@@ -1854,9 +1881,9 @@
   "zrodlo": "wlasciwosc",
   "liczba": false
  },
- "Are you sure you want to delete \"{{name}}\"? This won't delete any mods, but the view and its customisations will be permanently removed.": {
+ "Are you sure you want to delete \"{{name}}\"? This won't change any mods, but the view and its sort and filters will be permanently removed.": {
   "pliki": [
-   "src/renderer/src/extensions/mod_management/components/delete_mods_table_view_modal/DeleteModsTableViewModal.tsx"
+   "src/renderer/src/extensions/browse_nexus/hooks/use_browse_mods_views/useBrowseModsViews.hook.tsx"
   ],
   "zrodlo": "t",
   "liczba": false
@@ -1985,7 +2012,6 @@
   "pliki": [
    "src/renderer/src/extensions/extension_manager/tableAttributes.tsx",
    "src/renderer/src/extensions/gamebryo_plugin_management/views/PluginList.tsx",
-   "src/renderer/src/extensions/mod_management/hooks/use_mods_table_data_columns/useModsTableDataColumns.hook.tsx",
    "src/renderer/src/extensions/mod_management/views/Author.tsx",
    "src/renderer/src/extensions/mod_management/views/ModList.tsx"
   ],
@@ -2142,6 +2168,13 @@
   "zrodlo": "t",
   "liczba": false
  },
+ "Before": {
+  "pliki": [
+   "src/renderer/src/ui/components/compare_slider/CompareSlider.tsx"
+  ],
+  "zrodlo": "t",
+  "liczba": false
+ },
  "before (suggested)": {
   "pliki": [
    "extensions/mod-dependency-manager/src/views/ConflictEditor.tsx"
@@ -2152,6 +2185,13 @@
  "Before All": {
   "pliki": [
    "extensions/mod-dependency-manager/src/views/ConflictEditor.tsx"
+  ],
+  "zrodlo": "t",
+  "liczba": false
+ },
+ "Before and after comparison": {
+  "pliki": [
+   "src/renderer/src/ui/components/compare_slider/CompareSlider.tsx"
   ],
   "zrodlo": "t",
   "liczba": false
@@ -2566,6 +2606,7 @@
    "extensions/theme-switcher/src/SettingsTheme.tsx",
    "src/renderer/src/controls/Dropzone.tsx",
    "src/renderer/src/controls/InputButton.tsx",
+   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_details/delete_mod_files_modal/DeleteModFilesModal.tsx",
    "src/renderer/src/extensions/browse_nexus/hooks/use_add_collection/useAddCollection.hook.ts",
    "src/renderer/src/extensions/browser/views/BrowserView.tsx",
    "src/renderer/src/extensions/category_management/views/CategoryAddParent.tsx",
@@ -2601,9 +2642,6 @@
    "src/renderer/src/extensions/installer_fomod_ipc/utils/VortexIPCConnection.ts",
    "src/renderer/src/extensions/installer_fomod_native/installer.ts",
    "src/renderer/src/extensions/mod_management/InstallManager.ts",
-   "src/renderer/src/extensions/mod_management/components/delete_mods_table_view_modal/DeleteModsTableViewModal.tsx",
-   "src/renderer/src/extensions/mod_management/components/disable_shared_mods_modal/DisableSharedModsModal.tsx",
-   "src/renderer/src/extensions/mod_management/components/mods_table_view_name_modal/ModsTableViewNameModal.tsx",
    "src/renderer/src/extensions/mod_management/eventHandlers.ts",
    "src/renderer/src/extensions/mod_management/hooks/useModToolbarActions.hook.tsx",
    "src/renderer/src/extensions/mod_management/index.ts",
@@ -2634,6 +2672,8 @@
    "src/renderer/src/extensions/starter_dashlet/ToolEditDialog.tsx",
    "src/renderer/src/extensions/symlink_activator_elevate/Settings.tsx",
    "src/renderer/src/extensions/updater/SettingsUpdate.tsx",
+   "src/renderer/src/ui/components/view_picker/delete_view_modal/DeleteViewModal.tsx",
+   "src/renderer/src/ui/components/view_picker/view_name_modal/ViewNameModal.tsx",
    "src/renderer/src/util/message.ts",
    "src/renderer/src/views/layout/UIBlocker.tsx"
   ],
@@ -2677,11 +2717,9 @@
  },
  "Categories": {
   "pliki": [
-   "src/renderer/src/extensions/category_management/index.ts",
-   "src/renderer/src/extensions/category_management/views/CategoryDialog.tsx",
-   "src/renderer/src/extensions/mod_management/util/mods_table_views/modsTableViews.ts"
+   "src/renderer/src/extensions/category_management/views/CategoryDialog.tsx"
   ],
-  "zrodlo": "api,t,wlasciwosc",
+  "zrodlo": "t",
   "liczba": false
  },
  "Categories are maintained as a tree, so for example the Category \"Audio\" could have child categories \"Effects\" and \"Music\". If you're using the Categories from Nexus, you will find that all categories have a rather useless \"root\" that corresponds to the game name, so the whole path would be \"Skyrim -> Audio -> Effects\".\nThis option will shorten the displayed category by hiding that root.": {
@@ -2694,10 +2732,9 @@
  "Category": {
   "pliki": [
    "src/renderer/src/extensions/category_management/index.ts",
-   "src/renderer/src/extensions/collections/views/CollectionPageEdit/ModsEditPage.tsx",
-   "src/renderer/src/extensions/mod_management/hooks/use_mods_table_data_columns/useModsTableDataColumns.hook.tsx"
+   "src/renderer/src/extensions/collections/views/CollectionPageEdit/ModsEditPage.tsx"
   ],
-  "zrodlo": "t,wlasciwosc",
+  "zrodlo": "wlasciwosc",
   "liczba": false
  },
  "Category name": {
@@ -2754,7 +2791,6 @@
  "Changelog": {
   "pliki": [
    "extensions/changelog-dashlet/src/index.ts",
-   "src/renderer/src/extensions/mod_management/components/changelog_button/ChangelogButton.tsx",
    "src/renderer/src/extensions/mod_management/views/VersionChangelogButton.tsx"
   ],
   "zrodlo": "api,t",
@@ -2810,13 +2846,6 @@
    "src/renderer/src/extensions/collections/views/CollectionPageView/CollectionOverview.tsx",
    "src/renderer/src/extensions/mod_management/hooks/use_mod_actions/useModActions.hook.tsx",
    "src/renderer/src/extensions/mod_management/views/ModList.tsx"
-  ],
-  "zrodlo": "wlasciwosc",
-  "liczba": false
- },
- "Check for updates": {
-  "pliki": [
-   "src/renderer/src/extensions/mod_management/hooks/use_mod_actions/useModActions.hook.tsx"
   ],
   "zrodlo": "wlasciwosc",
   "liczba": false
@@ -2942,6 +2971,20 @@
   "zrodlo": "wlasciwosc",
   "liczba": false
  },
+ "Choose a file to install": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_details/main_file_picker/MainFilePicker.tsx"
+  ],
+  "zrodlo": "t",
+  "liczba": false
+ },
+ "Choose a file to install with Premium.": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/hooks/use_mod_upsell/useModUpsell.hook.tsx"
+  ],
+  "zrodlo": "t",
+  "liczba": false
+ },
  "Choose a Game Store": {
   "pliki": [
    "src/renderer/src/extensions/gamemode_management/index.ts"
@@ -2963,13 +3006,6 @@
   "zrodlo": "api",
   "liczba": false
  },
- "Choose update file": {
-  "pliki": [
-   "src/renderer/src/extensions/mod_management/components/mod_update/ModUpdate.tsx"
-  ],
-  "zrodlo": "t",
-  "liczba": false
- },
  "Choose User Data Folder": {
   "pliki": [
    "extensions/games/game-7daystodie/src/util.ts"
@@ -2982,6 +3018,13 @@
    "src/renderer/src/extensions/collections/collectionCreate.ts"
   ],
   "zrodlo": "wlasciwosc",
+  "liczba": false
+ },
+ "Choose which files to remove from {{mod}}": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_details/delete_mod_files_modal/DeleteModFilesModal.tsx"
+  ],
+  "zrodlo": "t",
   "liczba": false
  },
  "Chrome Fix": {
@@ -3055,6 +3098,13 @@
   "zrodlo": "t",
   "liczba": false
  },
+ "Clear mod details": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/hooks/use_mod_browsing_feedback/useModBrowsingFeedback.hook.tsx"
+  ],
+  "zrodlo": "t",
+  "liczba": false
+ },
  "Clear Rules": {
   "pliki": [
    "extensions/mod-dependency-manager/src/views/ConflictEditor.tsx"
@@ -3064,7 +3114,8 @@
  },
  "Clear search": {
   "pliki": [
-   "src/renderer/src/extensions/gamemode_management/components/search/Search.tsx"
+   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_list_empty_state/ModListEmptyState.tsx",
+   "src/renderer/src/ui/components/search/Search.tsx"
   ],
   "zrodlo": "t",
   "liczba": false
@@ -3179,6 +3230,7 @@
    "extensions/script-extender-error-check/src/index.ts",
    "src/renderer/src/controls/ErrorBoundary.tsx",
    "src/renderer/src/controls/Usage.tsx",
+   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_details/main_file_picker/MainFilePicker.tsx",
    "src/renderer/src/extensions/collections/collectionCreate.ts",
    "src/renderer/src/extensions/collections/collectionExport.ts",
    "src/renderer/src/extensions/collections/index.ts",
@@ -3222,6 +3274,7 @@
    "src/renderer/src/extensions/updater/index.ts",
    "src/renderer/src/extensions/updater/whats_new_dialog/WhatsNewDialog.tsx",
    "src/renderer/src/menu.ts",
+   "src/renderer/src/ui/components/modal/Modal.tsx",
    "src/renderer/src/util/message.ts",
    "src/renderer/src/views/components/Header/WindowControls.tsx"
   ],
@@ -3289,10 +3342,9 @@
  },
  "Collection": {
   "pliki": [
-   "src/renderer/src/extensions/collections/index.ts",
-   "src/renderer/src/extensions/mod_management/hooks/use_mods_table_data_columns/useModsTableDataColumns.hook.tsx"
+   "src/renderer/src/extensions/collections/index.ts"
   ],
-  "zrodlo": "t,wlasciwosc",
+  "zrodlo": "wlasciwosc",
   "liczba": false
  },
  "Collection can't be installed as another one is being installed already": {
@@ -3482,10 +3534,9 @@
  "Collections": {
   "pliki": [
    "src/renderer/src/extensions/browse_nexus/views/browse_page/browse_sections/BrowseSections.tsx",
-   "src/renderer/src/extensions/collections/index.ts",
-   "src/renderer/src/extensions/mod_management/util/mods_table_views/modsTableViews.ts"
+   "src/renderer/src/extensions/collections/index.ts"
   ],
-  "zrodlo": "api,t,wlasciwosc",
+  "zrodlo": "api,t",
   "liczba": false
  },
  "Combine": {
@@ -3540,6 +3591,7 @@
  },
  "Comments": {
   "pliki": [
+   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_details/ModDetails.tsx",
    "src/renderer/src/extensions/collections/views/CollectionPageView/CollectionOverview.tsx"
   ],
   "zrodlo": "t",
@@ -3597,6 +3649,13 @@
  "Community supported": {
   "pliki": [
    "src/renderer/src/ui/components/game_tile/GameTile.tsx"
+  ],
+  "zrodlo": "t",
+  "liczba": false
+ },
+ "Compare": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_details/mod_gallery/ModGallery.tsx"
   ],
   "zrodlo": "t",
   "liczba": false
@@ -3939,6 +3998,13 @@
   "zrodlo": "wlasciwosc",
   "liczba": false
  },
+ "Copy mod link": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_details/mod_menu/ModMenu.tsx"
+  ],
+  "zrodlo": "t",
+  "liczba": false
+ },
  "Copy of {{name}}": {
   "pliki": [
    "src/renderer/src/extensions/collections/util/cloneCollection.ts"
@@ -4012,9 +4078,23 @@
   "zrodlo": "t",
   "liczba": false
  },
- "Couldn't load the changelog": {
+ "Couldn't copy the mod link": {
   "pliki": [
-   "src/renderer/src/extensions/mod_management/components/collection_revision/CollectionRevision.tsx"
+   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_details/mod_menu/ModMenu.tsx"
+  ],
+  "zrodlo": "t",
+  "liczba": false
+ },
+ "Couldn't find what I was looking for": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/hooks/use_mod_browsing_feedback/useModBrowsingFeedback.hook.tsx"
+  ],
+  "zrodlo": "t",
+  "liczba": false
+ },
+ "Couldn't load this mod's files": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_details/mod_install_button/ModInstallButton.tsx"
   ],
   "zrodlo": "t",
   "liczba": false
@@ -4064,7 +4144,7 @@
  },
  "Create a new view": {
   "pliki": [
-   "src/renderer/src/extensions/mod_management/components/mods_table_view_name_modal/ModsTableViewNameModal.tsx"
+   "src/renderer/src/ui/components/view_picker/view_name_modal/ViewNameModal.tsx"
   ],
   "zrodlo": "t",
   "liczba": false
@@ -4142,7 +4222,7 @@
  },
  "Create view": {
   "pliki": [
-   "src/renderer/src/extensions/mod_management/components/mods_table_view_name_modal/ModsTableViewNameModal.tsx"
+   "src/renderer/src/ui/components/view_picker/view_name_modal/ViewNameModal.tsx"
   ],
   "zrodlo": "t",
   "liczba": false
@@ -4220,6 +4300,13 @@
  "Current load order": {
   "pliki": [
    "extensions/games/game-witcher3/src/mergers.ts"
+  ],
+  "zrodlo": "wlasciwosc",
+  "liczba": false
+ },
+ "Current lockfile": {
+  "pliki": [
+   "src/renderer/src/extensions/mod_management/components/plan_page/PlanDestinationDetail.tsx"
   ],
   "zrodlo": "wlasciwosc",
   "liczba": false
@@ -4396,14 +4483,13 @@
  },
  "Dates": {
   "pliki": [
-   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_filters/ModFilters.tsx"
+   "src/renderer/src/extensions/browse_nexus/util/mod_filters/time_range/timeRange.ts"
   ],
   "zrodlo": "t",
   "liczba": false
  },
  "default": {
   "pliki": [
-   "src/renderer/src/extensions/mod_management/components/mod_version/ModVersion.tsx",
    "src/renderer/src/extensions/mod_management/views/ModList.tsx"
   ],
   "zrodlo": "t",
@@ -4441,6 +4527,8 @@
  "Delete": {
   "pliki": [
    "extensions/gamebryo-savegame-management/src/views/SavegameList.tsx",
+   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_details/delete_mod_files_modal/DeleteModFilesModal.tsx",
+   "src/renderer/src/extensions/browse_nexus/hooks/use_delete_mod_files/useDeleteModFiles.hook.tsx",
    "src/renderer/src/extensions/category_management/views/CategoryListItem.tsx",
    "src/renderer/src/extensions/download_management/views/DownloadView.tsx",
    "src/renderer/src/extensions/mod_management/InstallManager.ts",
@@ -4449,6 +4537,13 @@
   ],
   "zrodlo": "t,wlasciwosc",
   "liczba": false
+ },
+ "Delete {{count}} file": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_details/delete_mod_files_modal/DeleteModFilesModal.tsx"
+  ],
+  "zrodlo": "t",
+  "liczba": true
  },
  "Delete & Redownload": {
   "pliki": [
@@ -4481,8 +4576,9 @@
  },
  "Delete view": {
   "pliki": [
-   "src/renderer/src/extensions/mod_management/components/delete_mods_table_view_modal/DeleteModsTableViewModal.tsx",
-   "src/renderer/src/extensions/mod_management/components/mods_table_toolbar/ModsTableToolbar.tsx"
+   "src/renderer/src/extensions/browse_nexus/hooks/use_browse_mods_views/useBrowseModsViews.hook.tsx",
+   "src/renderer/src/extensions/mod_management/components/mods_table_toolbar/ModsTableToolbar.tsx",
+   "src/renderer/src/ui/components/view_picker/delete_view_modal/DeleteViewModal.tsx"
   ],
   "zrodlo": "t",
   "liczba": false
@@ -4819,6 +4915,13 @@
   "zrodlo": "t",
   "liczba": false
  },
+ "Destination": {
+  "pliki": [
+   "src/renderer/src/extensions/mod_management/components/plan_page/PlanView.tsx"
+  ],
+  "zrodlo": "wlasciwosc",
+  "liczba": false
+ },
  "Details": {
   "pliki": [
    "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_details/ModDetails.tsx"
@@ -4902,13 +5005,6 @@
   "zrodlo": "t",
   "liczba": false
  },
- "Disable all mods": {
-  "pliki": [
-   "src/renderer/src/extensions/mod_management/components/disable_shared_mods_modal/DisableSharedModsModal.tsx"
-  ],
-  "zrodlo": "t",
-  "liczba": false
- },
  "Disable auto-apply": {
   "pliki": [
    "src/renderer/src/extensions/mod_management/hooks/useModToolbarActions.hook.tsx"
@@ -4926,13 +5022,6 @@
  "Disable mod": {
   "pliki": [
    "src/renderer/src/extensions/mod_management/util/ModHistory.ts"
-  ],
-  "zrodlo": "t",
-  "liczba": false
- },
- "Disable mods?": {
-  "pliki": [
-   "src/renderer/src/extensions/mod_management/components/disable_shared_mods_modal/DisableSharedModsModal.tsx"
   ],
   "zrodlo": "t",
   "liczba": false
@@ -4969,7 +5058,6 @@
    "src/renderer/src/extensions/extension_manager/tableAttributes.tsx",
    "src/renderer/src/extensions/gamebryo_plugin_management/views/PluginList.tsx",
    "src/renderer/src/extensions/gamebryo_plugin_management/views/PluginStatusFilter.tsx",
-   "src/renderer/src/extensions/mod_management/components/mods_table_switch/ModsTableSwitch.tsx",
    "src/renderer/src/extensions/mod_management/views/ModList.tsx"
   ],
   "zrodlo": "t,wlasciwosc",
@@ -4996,16 +5084,16 @@
   "zrodlo": "t",
   "liczba": false
  },
- "Disabling them may affect those collections. Keep the shared mods enabled to avoid issues.": {
+ "Disabling this feature is not recommended. If you have ModType conflicts present in your mods setup, disabling this will result in the External Changes Dialog being raised before any deployment/purge event and certain files not being deployed/purged correctly until you manually resolve the conflict. Please proceed with caution.": {
   "pliki": [
-   "src/renderer/src/extensions/mod_management/components/disable_shared_mods_modal/DisableSharedModsModal.tsx"
+   "extensions/mod-dependency-manager/src/views/Settings.tsx"
   ],
   "zrodlo": "t",
   "liczba": false
  },
- "Disabling this feature is not recommended. If you have ModType conflicts present in your mods setup, disabling this will result in the External Changes Dialog being raised before any deployment/purge event and certain files not being deployed/purged correctly until you manually resolve the conflict. Please proceed with caution.": {
+ "Discards your changes and returns this view to its defaults.": {
   "pliki": [
-   "extensions/mod-dependency-manager/src/views/Settings.tsx"
+   "src/renderer/src/extensions/browse_nexus/hooks/use_browse_mods_views/useBrowseModsViews.hook.tsx"
   ],
   "zrodlo": "t",
   "liczba": false
@@ -5365,6 +5453,13 @@
   "zrodlo": "t",
   "liczba": false
  },
+ "Download missing": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_details/delete_mod_files_modal/DeleteModFilesModal.tsx"
+  ],
+  "zrodlo": "t",
+  "liczba": false
+ },
  "Download mod": {
   "pliki": [
    "src/renderer/src/extensions/nexus_integration/views/FreeUserDLDialog.tsx"
@@ -5458,14 +5553,15 @@
  },
  "Downloaded": {
   "pliki": [
-   "src/renderer/src/extensions/download_management/downloadAttributes.tsx"
+   "src/renderer/src/extensions/download_management/downloadAttributes.tsx",
+   "src/renderer/src/extensions/mod_management/util/mod_status/modStatus.ts"
   ],
-  "zrodlo": "wlasciwosc",
+  "zrodlo": "t,wlasciwosc",
   "liczba": false
  },
- "Downloaded time": {
+ "Downloaded {{time}}": {
   "pliki": [
-   "src/renderer/src/extensions/mod_management/hooks/use_mods_table_data_columns/useModsTableDataColumns.hook.tsx"
+   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_details/main_file_picker/main_file_card/file_date/FileDate.tsx"
   ],
   "zrodlo": "t",
   "liczba": false
@@ -5620,13 +5716,6 @@
   "zrodlo": "t",
   "liczba": false
  },
- "Drop files to add mods": {
-  "pliki": [
-   "src/renderer/src/extensions/mod_management/components/mods_drop_target/ModsDropTarget.tsx"
-  ],
-  "zrodlo": "t",
-  "liczba": false
- },
  "Due to a bug you have to disable and re-enable the Workaround \"Allow Symlinks without elevation\"": {
   "pliki": [
    "src/renderer/src/extensions/symlink_activator_elevate/index.ts"
@@ -5684,9 +5773,9 @@
   "zrodlo": "t",
   "liczba": false
  },
- "e.g. Author view": {
+ "e.g. Most downloaded this month": {
   "pliki": [
-   "src/renderer/src/extensions/mod_management/components/mods_table_view_name_modal/ModsTableViewNameModal.tsx"
+   "src/renderer/src/extensions/browse_nexus/hooks/use_browse_mods_views/useBrowseModsViews.hook.tsx"
   ],
   "zrodlo": "t",
   "liczba": false
@@ -5694,6 +5783,13 @@
  "Earlier images": {
   "pliki": [
    "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_details/mod_gallery/ModGallery.tsx"
+  ],
+  "zrodlo": "t",
+  "liczba": false
+ },
+ "Easy to find mods": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/hooks/use_mod_browsing_feedback/useModBrowsingFeedback.hook.tsx"
   ],
   "zrodlo": "t",
   "liczba": false
@@ -5733,13 +5829,6 @@
   "zrodlo": "wlasciwosc",
   "liczba": false
  },
- "Edit collection": {
-  "pliki": [
-   "src/renderer/src/extensions/mod_management/hooks/use_mod_actions/useModActions.hook.tsx"
-  ],
-  "zrodlo": "wlasciwosc",
-  "liczba": false
- },
  "Edit Collection": {
   "pliki": [
    "src/renderer/src/extensions/collections/index.ts",
@@ -5760,6 +5849,13 @@
  "Edit Description": {
   "pliki": [
    "src/renderer/src/extensions/mod_management/views/Description.tsx"
+  ],
+  "zrodlo": "t",
+  "liczba": false
+ },
+ "Edit filters": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/hooks/use_browse_mods_views/useBrowseModsViews.hook.tsx"
   ],
   "zrodlo": "t",
   "liczba": false
@@ -5801,7 +5897,7 @@
  },
  "Edit view options": {
   "pliki": [
-   "src/renderer/src/extensions/mod_management/components/mods_table_toolbar/ModsTableToolbar.tsx"
+   "src/renderer/src/extensions/browse_nexus/hooks/use_browse_mods_views/useBrowseModsViews.hook.tsx"
   ],
   "zrodlo": "t",
   "liczba": false
@@ -5982,17 +6078,9 @@
    "src/renderer/src/extensions/extension_manager/tableAttributes.tsx",
    "src/renderer/src/extensions/gamebryo_plugin_management/views/PluginList.tsx",
    "src/renderer/src/extensions/gamebryo_plugin_management/views/PluginStatusFilter.tsx",
-   "src/renderer/src/extensions/mod_management/components/mods_table_switch/ModsTableSwitch.tsx",
    "src/renderer/src/extensions/mod_management/views/ModList.tsx"
   ],
   "zrodlo": "t,wlasciwosc",
-  "liczba": false
- },
- "Enabled time": {
-  "pliki": [
-   "src/renderer/src/extensions/mod_management/hooks/use_mods_table_data_columns/useModsTableDataColumns.hook.tsx"
-  ],
-  "zrodlo": "t",
   "liczba": false
  },
  "Enabled Time": {
@@ -6019,16 +6107,23 @@
  "Endorse": {
   "pliki": [
    "extensions/extension-dashlet/src/ExtensionsDashlet.tsx",
-   "src/renderer/src/extensions/collections/views/CollectionPageView/CollectionOverview.tsx"
+   "src/renderer/src/extensions/collections/views/CollectionPageView/CollectionOverview.tsx",
+   "src/renderer/src/extensions/nexus_integration/views/endorse_mod_button/EndorseModButton.tsx"
   ],
   "zrodlo": "t,wlasciwosc",
+  "liczba": false
+ },
+ "Endorse a collection from its page": {
+  "pliki": [
+   "src/renderer/src/extensions/nexus_integration/views/endorse_mod_button/EndorseModButton.tsx"
+  ],
+  "zrodlo": "t",
   "liczba": false
  },
  "Endorsed": {
   "pliki": [
    "src/renderer/src/extensions/collections/views/CollectionPageView/CollectionOverview.tsx",
-   "src/renderer/src/extensions/extension_manager/tableAttributes.tsx",
-   "src/renderer/src/extensions/nexus_integration/views/EndorseModButton.tsx"
+   "src/renderer/src/extensions/extension_manager/tableAttributes.tsx"
   ],
   "zrodlo": "t,wlasciwosc",
   "liczba": false
@@ -6036,7 +6131,7 @@
  "Endorsement disabled by author": {
   "pliki": [
    "src/renderer/src/extensions/collections/views/CollectionPageView/CollectionOverview.tsx",
-   "src/renderer/src/extensions/nexus_integration/views/EndorseModButton.tsx"
+   "src/renderer/src/extensions/nexus_integration/views/endorse_mod_button/EndorseModButton.tsx"
   ],
   "zrodlo": "t",
   "liczba": false
@@ -6076,6 +6171,13 @@
   ],
   "zrodlo": "wlasciwosc",
   "liczba": false
+ },
+ "Enter at least {{count}} characters to search.": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_search_box/ModSearchBox.tsx"
+  ],
+  "zrodlo": "t",
+  "liczba": true
  },
  "Enter download URL": {
   "pliki": [
@@ -6765,6 +6867,13 @@
   "zrodlo": "api,wlasciwosc",
   "liczba": false
  },
+ "Failed to delete download": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/util/delete_mod_files/deleteModFiles.ts"
+  ],
+  "zrodlo": "api",
+  "liczba": false
+ },
  "Failed to deploy mod": {
   "pliki": [
    "src/renderer/src/extensions/mod_management/index.ts"
@@ -6841,6 +6950,13 @@
    "src/renderer/src/extensions/symlink_activator_elevate/index.ts"
   ],
   "zrodlo": "api",
+  "liczba": false
+ },
+ "Failed to download {{name}}": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/util/install_nexus_file/installNexusFile.ts"
+  ],
+  "zrodlo": "t",
   "liczba": false
  },
  "Failed to download BepInEx dependency": {
@@ -7086,6 +7202,13 @@
    "extensions/nmm-import-tool/src/views/ImportDialog.tsx"
   ],
   "zrodlo": "api",
+  "liczba": false
+ },
+ "Failed to install {{name}}": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/util/install_nexus_file/installNexusFile.ts"
+  ],
+  "zrodlo": "t",
   "liczba": false
  },
  "Failed to install BepInEx": {
@@ -7835,7 +7958,7 @@
  },
  "Failed to uninstall mods": {
   "pliki": [
-   "src/renderer/src/extensions/mod_management/hooks/use_uninstall_mods/useUninstallMods.hook.ts"
+   "src/renderer/src/extensions/mod_management/util/uninstall_mods/uninstallMods.ts"
   ],
   "zrodlo": "api,wlasciwosc",
   "liczba": false
@@ -7969,6 +8092,13 @@
    "extensions/games/game-kingdomcome-deliverance/src/index.ts"
   ],
   "zrodlo": "api",
+  "liczba": false
+ },
+ "Fast and responsive": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/hooks/use_mod_browsing_feedback/useModBrowsingFeedback.hook.tsx"
+  ],
+  "zrodlo": "t",
   "liczba": false
  },
  "Faulty Witcher 3 Mod Limit Patch detected": {
@@ -8176,6 +8306,13 @@
   "zrodlo": "wlasciwosc",
   "liczba": false
  },
+ "File size: {{size}}": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_details/main_file_picker/main_file_card/MainFileCard.tsx"
+  ],
+  "zrodlo": "t",
+  "liczba": false
+ },
  "File Systems store files in two parts: \n - an index entry that contains the file name, access rights, change and creating times and so on\n - the actual file data\nHard Links work by creating a second index entry referencing the same data as the original. The second index is a full-fledged index, so there is no differentiation between \"original\" and \"link\" after the link was created.\nAdvantages:\n - perfect compatibility with all applications\n - no performance penalty\n - Wide OS and FS support\nDisadvantages:\n - mods have to be on the same partition as the game\n - Due to fact hard links are so \"compatible\", a lot of applications will act as if original and link were separate files. This includes some backup solutions, tools that measure used disk space and so on, so it will often look like the link was actually a copy.": {
   "pliki": [
    "src/renderer/src/extensions/hardlink_activator/index.ts"
@@ -8266,6 +8403,13 @@
    "src/renderer/src/extensions/browse_nexus/components/browse_mods/browse_mods_bar/BrowseModsBar.tsx"
   ],
   "zrodlo": "t",
+  "liczba": false
+ },
+ "Filter by path": {
+  "pliki": [
+   "src/renderer/src/extensions/mod_management/components/plan_page/PlanFilters.tsx"
+  ],
+  "zrodlo": "wlasciwosc",
   "liczba": false
  },
  "Filter by plugin": {
@@ -8578,13 +8722,6 @@
   "zrodlo": "wlasciwosc",
   "liczba": false
  },
- "Game art": {
-  "pliki": [
-   "src/renderer/src/views/components/dev_tools/DevToolsMenu.tsx"
-  ],
-  "zrodlo": "wlasciwosc",
-  "liczba": false
- },
  "Game details": {
   "pliki": [
    "src/renderer/src/extensions/gamemode_management/components/GameDetailsModal.tsx",
@@ -8598,13 +8735,6 @@
    "src/renderer/src/extensions/gamemode_management/components/detected_games/DetectedGames.tsx"
   ],
   "zrodlo": "t",
-  "liczba": false
- },
- "Game disabled": {
-  "pliki": [
-   "src/renderer/src/extensions/profile_management/index.ts"
-  ],
-  "zrodlo": "api",
   "liczba": false
  },
  "Game discovery": {
@@ -8853,13 +8983,6 @@
   "zrodlo": "wlasciwosc",
   "liczba": false
  },
- "Generate mod report": {
-  "pliki": [
-   "src/renderer/src/extensions/mod_management/hooks/use_mod_actions/useModActions.hook.tsx"
-  ],
-  "zrodlo": "wlasciwosc",
-  "liczba": false
- },
  "Generate Patch": {
   "pliki": [
    "extensions/games/game-witcher3/src/modLimitPatch.ts"
@@ -8899,21 +9022,28 @@
  },
  "Give feedback": {
   "pliki": [
-   "src/renderer/src/extensions/mod_management/components/mods_table_toolbar/ModsTableToolbar.tsx"
+   "src/renderer/src/extensions/browse_nexus/components/browse_mods/browse_mods_bar/BrowseModsBar.tsx"
   ],
   "zrodlo": "t",
   "liczba": false
  },
- "Give your view a name. You can customise its columns, grouping and filters after creating it.": {
+ "Give your view a name. It keeps the sort and filters showing now, and saves any you change after.": {
   "pliki": [
-   "src/renderer/src/extensions/mod_management/components/mods_table_view_name_modal/ModsTableViewNameModal.tsx"
+   "src/renderer/src/extensions/browse_nexus/hooks/use_browse_mods_views/useBrowseModsViews.hook.tsx"
   ],
   "zrodlo": "t",
   "liczba": false
  },
- "Give your view a new name. Your columns, grouping and filters won't change.": {
+ "Give your view a new name. Its sort and filters won't change.": {
   "pliki": [
-   "src/renderer/src/extensions/mod_management/components/mods_table_view_name_modal/ModsTableViewNameModal.tsx"
+   "src/renderer/src/extensions/browse_nexus/hooks/use_browse_mods_views/useBrowseModsViews.hook.tsx"
+  ],
+  "zrodlo": "t",
+  "liczba": false
+ },
+ "Glad you're enjoying it": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/hooks/use_mod_browsing_feedback/useModBrowsingFeedback.hook.tsx"
   ],
   "zrodlo": "t",
   "liczba": false
@@ -8978,13 +9108,6 @@
    "src/renderer/src/extensions/gamebryo_plugin_management/views/PluginList.tsx"
   ],
   "zrodlo": "t,wlasciwosc",
-  "liczba": false
- },
- "Group by": {
-  "pliki": [
-   "src/renderer/src/extensions/mod_management/components/mods_table_group_by/ModsTableGroupBy.tsx"
-  ],
-  "zrodlo": "t",
   "liczba": false
  },
  "Group Name": {
@@ -9121,6 +9244,13 @@
   "zrodlo": "t",
   "liczba": false
  },
+ "Help us improve browsing by telling us what went wrong.": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/hooks/use_mod_browsing_feedback/useModBrowsingFeedback.hook.tsx"
+  ],
+  "zrodlo": "t",
+  "liczba": false
+ },
  "Help us improve your modding experience": {
   "pliki": [
    "src/renderer/src/extensions/analytics/index.ts"
@@ -9131,6 +9261,13 @@
  "Help us provide you with the best modding experience. With your permission, we will collect analytics information and send it to our team to help us improve quality and performance. This information is sent anonymously and will never be shared with a 3rd party.": {
   "pliki": [
    "src/renderer/src/extensions/analytics/views/SettingsAnalytics.tsx"
+  ],
+  "zrodlo": "t",
+  "liczba": false
+ },
+ "Help us understand what's working by telling us what you liked.": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/hooks/use_mod_browsing_feedback/useModBrowsingFeedback.hook.tsx"
   ],
   "zrodlo": "t",
   "liczba": false
@@ -9150,6 +9287,13 @@
    "src/renderer/src/extensions/gamemode_management/views/HideGameIcon.tsx",
    "src/renderer/src/extensions/onboarding_dashlet/Dashlet.tsx",
    "src/renderer/src/extensions/profile_management/views/ProfileView.tsx"
+  ],
+  "zrodlo": "t",
+  "liczba": false
+ },
+ "Hide adult content": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/util/mod_filters/adult_content/adultContent.ts"
   ],
   "zrodlo": "t",
   "liczba": false
@@ -9277,6 +9421,14 @@
   "zrodlo": "wlasciwosc",
   "liczba": false
  },
+ "How's the browsing experience?": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/components/browse_mods/load_more_feedback/LoadMoreFeedback.tsx",
+   "src/renderer/src/extensions/browse_nexus/hooks/use_mod_browsing_feedback/useModBrowsingFeedback.hook.tsx"
+  ],
+  "zrodlo": "t",
+  "liczba": false
+ },
  "I am sorry for the inconvenience": {
   "pliki": [
    "src/renderer/src/extensions/symlink_activator_elevate/index.ts"
@@ -9284,9 +9436,25 @@
   "zrodlo": "wlasciwosc",
   "liczba": false
  },
+ "I don't like it": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/components/browse_mods/load_more_feedback/LoadMoreFeedback.tsx",
+   "src/renderer/src/extensions/browse_nexus/hooks/use_mod_browsing_feedback/useModBrowsingFeedback.hook.tsx"
+  ],
+  "zrodlo": "t",
+  "liczba": false
+ },
  "I have tried the above steps and confirm this collection does not work.": {
   "pliki": [
    "src/renderer/src/extensions/collections/views/CollectionPageView/HealthDownvoteDialog.tsx"
+  ],
+  "zrodlo": "t",
+  "liczba": false
+ },
+ "I like it": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/components/browse_mods/load_more_feedback/LoadMoreFeedback.tsx",
+   "src/renderer/src/extensions/browse_nexus/hooks/use_mod_browsing_feedback/useModBrowsingFeedback.hook.tsx"
   ],
   "zrodlo": "t",
   "liczba": false
@@ -9488,13 +9656,6 @@
   ],
   "zrodlo": "t,wlasciwosc",
   "liczba": false
- },
- "Image {{index}} of {{count}}": {
-  "pliki": [
-   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_details/mod_gallery/ModGallery.tsx"
-  ],
-  "zrodlo": "t",
-  "liczba": true
  },
  "Images": {
   "pliki": [
@@ -9802,13 +9963,6 @@
   "zrodlo": "wlasciwosc",
   "liczba": false
  },
- "Individual files and folders are packaged into mods before being added.": {
-  "pliki": [
-   "src/renderer/src/extensions/mod_management/components/mods_drop_target/ModsDropTarget.tsx"
-  ],
-  "zrodlo": "t",
-  "liczba": false
- },
  "Ingame Location": {
   "pliki": [
    "extensions/gamebryo-savegame-management/src/savegameAttributes.tsx"
@@ -9868,6 +10022,8 @@
  "Install": {
   "pliki": [
    "extensions/extension-dashlet/src/ExtensionsDashlet.tsx",
+   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_details/main_file_picker/main_file_card/MainFileCard.tsx",
+   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_details/mod_install_button/ModInstallButton.tsx",
    "src/renderer/src/extensions/collections/index.ts",
    "src/renderer/src/extensions/collections/views/CollectionPageView/index.tsx",
    "src/renderer/src/extensions/collections/views/CollectionTile/RemoteTile.tsx",
@@ -9876,18 +10032,10 @@
    "src/renderer/src/extensions/extension_manager/index.ts",
    "src/renderer/src/extensions/gamemode_management/index.ts",
    "src/renderer/src/extensions/mod_management/InstallManager.ts",
-   "src/renderer/src/extensions/mod_management/components/mod_row_actions/ModRowActions.tsx",
    "src/renderer/src/extensions/mod_management/hooks/use_mod_actions/useModActions.hook.tsx",
    "src/renderer/src/extensions/mod_management/views/ModList.tsx"
   ],
   "zrodlo": "t,wlasciwosc",
-  "liczba": false
- },
- "Install {{name}}": {
-  "pliki": [
-   "src/renderer/src/extensions/mod_management/components/mods_table_switch/ModsTableSwitch.tsx"
-  ],
-  "zrodlo": "t",
   "liczba": false
  },
  "Install All": {
@@ -10036,13 +10184,6 @@
   "zrodlo": "t",
   "liczba": false
  },
- "Install recommendations": {
-  "pliki": [
-   "src/renderer/src/extensions/mod_management/hooks/use_mod_actions/useModActions.hook.tsx"
-  ],
-  "zrodlo": "wlasciwosc",
-  "liczba": false
- },
  "Install Recommendations": {
   "pliki": [
    "src/renderer/src/extensions/mod_management/InstallManager.ts",
@@ -10064,6 +10205,13 @@
    "src/renderer/src/extensions/collections/views/CollectionPageEdit/ModsEditPage.tsx"
   ],
   "zrodlo": "api,wlasciwosc",
+  "liczba": false
+ },
+ "Install via mod page (free)": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/hooks/use_mod_upsell/useModUpsell.hook.tsx"
+  ],
+  "zrodlo": "t",
   "liczba": false
  },
  "Install: \"Fresh Install\" will install the mod as Vortex would usually do, installer dialog and everything. \"Replicate\" will extract only the files you have extracted yourself, in exactly the same location. This basically ensures the user gets the same options as you without having to pick them but it only works when you have selected \"Exact version\" in the Version column. It will also considerably increase the time it takes to export the collection.": {
@@ -10115,13 +10263,6 @@
   "zrodlo": "api",
   "liczba": false
  },
- "Installation time": {
-  "pliki": [
-   "src/renderer/src/extensions/mod_management/hooks/use_mods_table_data_columns/useModsTableDataColumns.hook.tsx"
-  ],
-  "zrodlo": "t",
-  "liczba": false
- },
  "Installation Time": {
   "pliki": [
    "src/renderer/src/extensions/mod_management/modAttributes.tsx"
@@ -10138,7 +10279,16 @@
  },
  "Installed": {
   "pliki": [
-   "src/renderer/src/extensions/extension_manager/BrowseExtensions.tsx"
+   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_details/delete_mod_files_modal/DeleteModFilesModal.tsx",
+   "src/renderer/src/extensions/extension_manager/BrowseExtensions.tsx",
+   "src/renderer/src/extensions/mod_management/util/mod_status/modStatus.ts"
+  ],
+  "zrodlo": "t",
+  "liczba": false
+ },
+ "Installed {{time}}": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_details/main_file_picker/main_file_card/file_date/FileDate.tsx"
   ],
   "zrodlo": "t",
   "liczba": false
@@ -10196,7 +10346,6 @@
   "pliki": [
    "src/renderer/src/extensions/collections/views/CollectionPageView/CollectionProgress.tsx",
    "src/renderer/src/extensions/collections/views/CollectionPageView/index.tsx",
-   "src/renderer/src/extensions/mod_management/components/mods_table_switch/ModsTableSwitch.tsx",
    "src/renderer/src/extensions/mod_management/views/ModList.tsx"
   ],
   "zrodlo": "t,wlasciwosc",
@@ -10216,6 +10365,13 @@
   "zrodlo": "wlasciwosc",
   "liczba": false
  },
+ "Installing or updating was confusing": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/hooks/use_mod_browsing_feedback/useModBrowsingFeedback.hook.tsx"
+  ],
+  "zrodlo": "t",
+  "liczba": false
+ },
  "Installing with \"Same Installer Options\" may break if the mod gets updated. You may want to switch to \"Exact only\" to be safe.": {
   "pliki": [
    "src/renderer/src/extensions/collections/views/CollectionPageEdit/ModsEditPage.tsx"
@@ -10223,16 +10379,9 @@
   "zrodlo": "t",
   "liczba": false
  },
- "Installing…": {
+ "Installing without leaving Vortex": {
   "pliki": [
-   "src/renderer/src/extensions/mod_management/components/mod_row_actions/ModRowActions.tsx"
-  ],
-  "zrodlo": "t",
-  "liczba": false
- },
- "Installs the mod into your game, where it can be enabled or disabled.": {
-  "pliki": [
-   "src/renderer/src/extensions/mod_management/components/mod_row_actions/ModRowActions.tsx"
+   "src/renderer/src/extensions/browse_nexus/hooks/use_mod_browsing_feedback/useModBrowsingFeedback.hook.tsx"
   ],
   "zrodlo": "t",
   "liczba": false
@@ -10541,13 +10690,6 @@
   "zrodlo": "t",
   "liczba": false
  },
- "Keep shared mods enabled": {
-  "pliki": [
-   "src/renderer/src/extensions/mod_management/components/disable_shared_mods_modal/DisableSharedModsModal.tsx"
-  ],
-  "zrodlo": "t",
-  "liczba": false
- },
  "Key": {
   "pliki": [
    "src/renderer/src/extensions/starter_dashlet/EnvButton.tsx"
@@ -10585,28 +10727,28 @@
  },
  "Last 14 days": {
   "pliki": [
-   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_filters/ModFilters.tsx"
+   "src/renderer/src/extensions/browse_nexus/util/mod_filters/time_range/timeRange.ts"
   ],
   "zrodlo": "t",
   "liczba": false
  },
  "Last 24 hours": {
   "pliki": [
-   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_filters/ModFilters.tsx"
+   "src/renderer/src/extensions/browse_nexus/util/mod_filters/time_range/timeRange.ts"
   ],
   "zrodlo": "t",
   "liczba": false
  },
  "Last 28 days": {
   "pliki": [
-   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_filters/ModFilters.tsx"
+   "src/renderer/src/extensions/browse_nexus/util/mod_filters/time_range/timeRange.ts"
   ],
   "zrodlo": "t",
   "liczba": false
  },
  "Last 7 days": {
   "pliki": [
-   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_filters/ModFilters.tsx"
+   "src/renderer/src/extensions/browse_nexus/util/mod_filters/time_range/timeRange.ts"
   ],
   "zrodlo": "t",
   "liczba": false
@@ -10683,7 +10825,7 @@
  },
  "Last year": {
   "pliki": [
-   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_filters/ModFilters.tsx"
+   "src/renderer/src/extensions/browse_nexus/util/mod_filters/time_range/timeRange.ts"
   ],
   "zrodlo": "t",
   "liczba": false
@@ -10780,7 +10922,8 @@
  },
  "Learn more": {
   "pliki": [
-   "src/renderer/src/controls/More.tsx"
+   "src/renderer/src/controls/More.tsx",
+   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_list_empty_state/ModListEmptyState.tsx"
   ],
   "zrodlo": "t",
   "liczba": false
@@ -10948,6 +11091,13 @@
   "zrodlo": "wlasciwosc",
   "liczba": false
  },
+ "Load more mods": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_list/ModList.tsx"
+  ],
+  "zrodlo": "t",
+  "liczba": false
+ },
  "Load order": {
   "pliki": [
    "extensions/games/game-pillarsofeternity2/src/index.ts",
@@ -11035,13 +11185,6 @@
  "Loaded by the engine, can't be configured": {
   "pliki": [
    "src/renderer/src/extensions/gamebryo_plugin_management/views/PluginFlags.tsx"
-  ],
-  "zrodlo": "t",
-  "liczba": false
- },
- "Loading changelog": {
-  "pliki": [
-   "src/renderer/src/extensions/mod_management/components/collection_revision/CollectionRevision.tsx"
   ],
   "zrodlo": "t",
   "liczba": false
@@ -11148,6 +11291,20 @@
  "Log in or register on the Nexus Mods website": {
   "pliki": [
    "src/renderer/src/extensions/nexus_integration/views/LoginDialog.tsx"
+  ],
+  "zrodlo": "t",
+  "liczba": false
+ },
+ "Log in to endorse": {
+  "pliki": [
+   "src/renderer/src/extensions/nexus_integration/views/endorse_mod_button/EndorseModButton.tsx"
+  ],
+  "zrodlo": "t",
+  "liczba": false
+ },
+ "Log in to view adult content": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/util/mod_filters/adult_content/adultContent.ts"
   ],
   "zrodlo": "t",
   "liczba": false
@@ -11402,18 +11559,18 @@
   "zrodlo": "api",
   "liczba": false
  },
+ "Manage categories": {
+  "pliki": [
+   "src/renderer/src/extensions/category_management/index.ts"
+  ],
+  "zrodlo": "api",
+  "liczba": false
+ },
  "Manage extensions that add features and game support to Vortex.": {
   "pliki": [
    "src/renderer/src/extensions/extension_manager/ExtensionManager.tsx"
   ],
   "zrodlo": "t",
-  "liczba": false
- },
- "Manage file conflicts": {
-  "pliki": [
-   "src/renderer/src/extensions/mod_management/hooks/use_mod_actions/useModActions.hook.tsx"
-  ],
-  "zrodlo": "wlasciwosc",
   "liczba": false
  },
  "Manage File Conflicts": {
@@ -11436,6 +11593,14 @@
    "src/renderer/src/extensions/gamebryo_plugin_management/index.ts"
   ],
   "zrodlo": "api",
+  "liczba": false
+ },
+ "Manage mod": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_details/main_file_picker/main_file_card/MainFileCard.tsx",
+   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_details/mod_install_button/ModInstallButton.tsx"
+  ],
+  "zrodlo": "t",
   "liczba": false
  },
  "Manage Rules": {
@@ -11506,7 +11671,7 @@
   "pliki": [
    "src/renderer/src/extensions/gamemode_management/index.ts"
   ],
-  "zrodlo": "t",
+  "zrodlo": "api",
   "liczba": false
  },
  "Many Stardew Valley mods generate their own configuration files during game play. By default the generated files are, ingested by their respective mods.[br][/br][br][/br]Unfortunately the mod configuration files are lost when updating or removing a mod.[br][/br][br][/br] This button allows you to Import all of your active mod's configuration files into a single mod which will remain unaffected by mod updates.[br][/br][br][/br]Would you like to enable this functionality? (SMAPI must be installed)": {
@@ -11737,6 +11902,8 @@
  "Mod": {
   "pliki": [
    "src/renderer/src/extensions/gamebryo_plugin_management/views/PluginList.tsx",
+   "src/renderer/src/extensions/mod_management/components/plan_page/PlanFilters.tsx",
+   "src/renderer/src/extensions/mod_management/components/plan_page/PlanView.tsx",
    "src/renderer/src/extensions/mod_management/views/ExternalChangeDialog.tsx"
   ],
   "zrodlo": "wlasciwosc",
@@ -11797,6 +11964,13 @@
  "Mod changes will need to be applied manually.": {
   "pliki": [
    "src/renderer/src/extensions/mod_management/hooks/useModToolbarActions.hook.tsx"
+  ],
+  "zrodlo": "t",
+  "liczba": false
+ },
+ "Mod comments aren't available in Vortex yet": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_details/mod_comments_coming_soon/ModCommentsComingSoon.tsx"
   ],
   "zrodlo": "t",
   "liczba": false
@@ -11915,6 +12089,13 @@
   "zrodlo": "t",
   "liczba": false
  },
+ "Mod link copied": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_details/mod_menu/ModMenu.tsx"
+  ],
+  "zrodlo": "t",
+  "liczba": false
+ },
  "Mod looks like a replacer": {
   "pliki": [
    "extensions/games/game-baldursgate3/src/modTypes.ts"
@@ -11962,13 +12143,6 @@
   "zrodlo": "t",
   "liczba": false
  },
- "Mod not identified": {
-  "pliki": [
-   "src/renderer/src/extensions/mod_management/components/mod_update/ModUpdate.tsx"
-  ],
-  "zrodlo": "t",
-  "liczba": false
- },
  "Mod not identified correctly": {
   "pliki": [
    "src/renderer/src/extensions/nexus_integration/views/NexusModIdDetail.tsx"
@@ -11981,6 +12155,13 @@
    "extensions/mod-highlight/src/index.tsx"
   ],
   "zrodlo": "wlasciwosc",
+  "liczba": false
+ },
+ "Mod options": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_details/mod_install_button/mod_options_split_button/ModOptionsSplitButton.tsx"
+  ],
+  "zrodlo": "t",
   "liczba": false
  },
  "Mod Organizer (MO) Migration Tool": {
@@ -12033,25 +12214,11 @@
   "zrodlo": "t",
   "liczba": false
  },
- "Mod size": {
-  "pliki": [
-   "src/renderer/src/extensions/mod_management/hooks/use_mods_table_data_columns/useModsTableDataColumns.hook.tsx"
-  ],
-  "zrodlo": "t",
-  "liczba": false
- },
  "Mod Size": {
   "pliki": [
    "src/renderer/src/extensions/mod_management/views/ModList.tsx"
   ],
   "zrodlo": "wlasciwosc",
-  "liczba": false
- },
- "Mod source unknown": {
-  "pliki": [
-   "src/renderer/src/extensions/mod_management/components/mod_update/ModUpdate.tsx"
-  ],
-  "zrodlo": "t",
   "liczba": false
  },
  "Mod Staging Folder": {
@@ -12085,13 +12252,6 @@
  "Mod Tracked": {
   "pliki": [
    "src/renderer/src/extensions/nexus_integration/util/tracking.tsx"
-  ],
-  "zrodlo": "t",
-  "liczba": false
- },
- "Mod type": {
-  "pliki": [
-   "src/renderer/src/extensions/mod_management/hooks/use_mods_table_data_columns/useModsTableDataColumns.hook.tsx"
   ],
   "zrodlo": "t",
   "liczba": false
@@ -12198,7 +12358,6 @@
    "src/renderer/src/extensions/browse_nexus/views/browse_page/browse_sections/BrowseSections.tsx",
    "src/renderer/src/extensions/collections/views/CollectionPageEdit/index.tsx",
    "src/renderer/src/extensions/collections/views/CollectionPageView/index.tsx",
-   "src/renderer/src/extensions/mod_management/components/mods_table_switch/ModsTableSwitch.tsx",
    "src/renderer/src/extensions/mod_management/index.ts",
    "src/renderer/src/extensions/mod_management/views/ModList.tsx"
   ],
@@ -12284,6 +12443,13 @@
   "zrodlo": "t",
   "liczba": false
  },
+ "Mods without mod manager support or using legacy requirements aren’t included.": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_list_empty_state/ModListEmptyState.tsx"
+  ],
+  "zrodlo": "t",
+  "liczba": false
+ },
  "Monitor Savegame directory for changes": {
   "pliki": [
    "extensions/gamebryo-savegame-management/src/views/Settings.tsx"
@@ -12353,6 +12519,20 @@
   "zrodlo": "t",
   "liczba": false
  },
+ "More mods couldn't be loaded. Try again.": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_list/ModList.tsx"
+  ],
+  "zrodlo": "t",
+  "liczba": false
+ },
+ "More options": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_details/mod_menu/ModMenu.tsx"
+  ],
+  "zrodlo": "t",
+  "liczba": false
+ },
  "More Videos by {{author}}": {
   "pliki": [
    "extensions/documentation/src/controls/TutorialButton.tsx"
@@ -12390,7 +12570,7 @@
  },
  "Most popular": {
   "pliki": [
-   "src/renderer/src/extensions/browse_nexus/components/browse_mods/browse_mods_bar/BrowseModsBar.tsx"
+   "src/renderer/src/extensions/browse_nexus/hooks/use_browse_mods_views/useBrowseModsViews.hook.tsx"
   ],
   "zrodlo": "t",
   "liczba": false
@@ -12591,7 +12771,6 @@
    "src/renderer/src/extensions/extension_manager/BrowseExtensions.tsx",
    "src/renderer/src/extensions/extension_manager/tableAttributes.tsx",
    "src/renderer/src/extensions/gamebryo_plugin_management/views/PluginList.tsx",
-   "src/renderer/src/extensions/mod_management/components/mods_table_switch/ModsTableSwitch.tsx",
    "src/renderer/src/extensions/starter_dashlet/ToolEditDialog.tsx"
   ],
   "zrodlo": "api,t,wlasciwosc",
@@ -12652,7 +12831,7 @@
  },
  "Name view": {
   "pliki": [
-   "src/renderer/src/extensions/mod_management/components/mods_table_view_name_modal/ModsTableViewNameModal.tsx"
+   "src/renderer/src/ui/components/view_picker/view_name_modal/ViewNameModal.tsx"
   ],
   "zrodlo": "t",
   "liczba": false
@@ -12758,7 +12937,6 @@
  "Never": {
   "pliki": [
    "src/renderer/src/extensions/collections/views/CollectionPageView/CollectionOverview.tsx",
-   "src/renderer/src/extensions/mod_management/hooks/use_mods_table_data_columns/useModsTableDataColumns.hook.tsx",
    "src/renderer/src/extensions/mod_management/modAttributes.tsx"
   ],
   "zrodlo": "t",
@@ -12767,13 +12945,6 @@
  "Never enabled": {
   "pliki": [
    "src/renderer/src/extensions/mod_management/modAttributes.tsx"
-  ],
-  "zrodlo": "t",
-  "liczba": false
- },
- "Never installed": {
-  "pliki": [
-   "src/renderer/src/extensions/mod_management/components/mods_table_switch/ModsTableSwitch.tsx"
   ],
   "zrodlo": "t",
   "liczba": false
@@ -12830,7 +13001,7 @@
  },
  "New releases": {
   "pliki": [
-   "src/renderer/src/extensions/browse_nexus/components/browse_mods/browse_mods_bar/BrowseModsBar.tsx"
+   "src/renderer/src/extensions/browse_nexus/hooks/use_browse_mods_views/useBrowseModsViews.hook.tsx"
   ],
   "zrodlo": "t",
   "liczba": false
@@ -12858,7 +13029,6 @@
  },
  "Newest Version": {
   "pliki": [
-   "src/renderer/src/extensions/mod_management/components/changelog_button/ChangelogButton.tsx",
    "src/renderer/src/extensions/mod_management/views/VersionChangelogButton.tsx"
   ],
   "zrodlo": "t",
@@ -12950,13 +13120,6 @@
   "zrodlo": "t,wlasciwosc",
   "liczba": false
  },
- "No {{column}}": {
-  "pliki": [
-   "src/renderer/src/extensions/mod_management/util/mods_table_views/modsTableViews.ts"
-  ],
-  "zrodlo": "t",
-  "liczba": false
- },
  "No active profile for 7dtd": {
   "pliki": [
    "extensions/games/game-7daystodie/src/index.tsx",
@@ -12965,16 +13128,16 @@
   "zrodlo": "api",
   "liczba": false
  },
- "No associated archive.": {
+ "No adult content": {
   "pliki": [
-   "src/renderer/src/extensions/mod_management/views/ModList.tsx"
+   "src/renderer/src/extensions/browse_nexus/util/mod_filters/adult_content/adultContent.ts"
   ],
   "zrodlo": "t",
   "liczba": false
  },
- "No author": {
+ "No associated archive.": {
   "pliki": [
-   "src/renderer/src/extensions/mod_management/util/mods_table_views/modsTableViews.ts"
+   "src/renderer/src/extensions/mod_management/views/ModList.tsx"
   ],
   "zrodlo": "t",
   "liczba": false
@@ -13005,20 +13168,6 @@
    "src/renderer/src/extensions/nexus_integration/views/Settings.tsx"
   ],
   "zrodlo": "wlasciwosc",
-  "liczba": false
- },
- "No changelog for this revision": {
-  "pliki": [
-   "src/renderer/src/extensions/mod_management/components/collection_revision/CollectionRevision.tsx"
-  ],
-  "zrodlo": "t",
-  "liczba": false
- },
- "No collection": {
-  "pliki": [
-   "src/renderer/src/extensions/mod_management/util/mods_table_views/modsTableViews.ts"
-  ],
-  "zrodlo": "t",
   "liczba": false
  },
  "No compatible game being managed": {
@@ -13063,6 +13212,13 @@
    "src/renderer/src/extensions/mod_management/views/Description.tsx"
   ],
   "zrodlo": "t",
+  "liczba": false
+ },
+ "No destination matches the filters": {
+  "pliki": [
+   "src/renderer/src/extensions/mod_management/components/plan_page/PlanView.tsx"
+  ],
+  "zrodlo": "wlasciwosc",
   "liczba": false
  },
  "No Feedback Response Required": {
@@ -13171,13 +13327,6 @@
   "zrodlo": "wlasciwosc",
   "liczba": false
  },
- "No mods found": {
-  "pliki": [
-   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_list/ModList.tsx"
-  ],
-  "zrodlo": "t",
-  "liczba": false
- },
  "No mods installed; nothing to check.": {
   "pliki": [
    "src/renderer/src/extensions/health_check/core/perModRunner.ts"
@@ -13185,9 +13334,16 @@
   "zrodlo": "wlasciwosc",
   "liczba": false
  },
- "No mods match your search": {
+ "No mods match \"{{search}}\"": {
   "pliki": [
-   "src/renderer/src/extensions/mod_management/components/mods_table_switch/ModsTableSwitch.tsx"
+   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_list_empty_state/ModListEmptyState.tsx"
+  ],
+  "zrodlo": "t",
+  "liczba": false
+ },
+ "No mods match your filters": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_list_empty_state/ModListEmptyState.tsx"
   ],
   "zrodlo": "t",
   "liczba": false
@@ -13197,6 +13353,20 @@
    "src/renderer/src/extensions/mod_management/views/ModList.tsx"
   ],
   "zrodlo": "api",
+  "liczba": false
+ },
+ "No mods to show for {{game}}": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_list_empty_state/ModListEmptyState.tsx"
+  ],
+  "zrodlo": "t",
+  "liczba": false
+ },
+ "No mods to show for this game": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_list_empty_state/ModListEmptyState.tsx"
+  ],
+  "zrodlo": "t",
   "liczba": false
  },
  "No need to use the elevated variant, use the regular symlink deployment": {
@@ -13350,8 +13520,14 @@
   "pliki": [
    "src/renderer/src/extensions/collections/index.ts",
    "src/renderer/src/extensions/installer_fomod_shared/views/InstallerDialog.tsx",
-   "src/renderer/src/extensions/mod_management/components/mods_table_group_by/ModsTableGroupBy.tsx",
    "src/renderer/src/views/layout/ProfileSwitcher.tsx"
+  ],
+  "zrodlo": "t",
+  "liczba": false
+ },
+ "None have been added yet, or the ones that exist can't be shown in Vortex.": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_list_empty_state/ModListEmptyState.tsx"
   ],
   "zrodlo": "t",
   "liczba": false
@@ -13398,6 +13574,13 @@
   "zrodlo": "t",
   "liczba": false
  },
+ "Not enough information to choose a mod": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/hooks/use_mod_browsing_feedback/useModBrowsingFeedback.hook.tsx"
+  ],
+  "zrodlo": "t",
+  "liczba": false
+ },
  "Not enough quota": {
   "pliki": [
    "src/renderer/src/util/nativeErrors.ts"
@@ -13410,7 +13593,6 @@
    "src/renderer/src/controls/table/TableRow.tsx",
    "src/renderer/src/extensions/collections/views/CollectionPageView/CollectionItemStatus.tsx",
    "src/renderer/src/extensions/collections/views/CollectionPageView/index.tsx",
-   "src/renderer/src/extensions/mod_management/hooks/use_mods_table_data_columns/useModsTableDataColumns.hook.tsx",
    "src/renderer/src/extensions/mod_management/modAttributes.tsx"
   ],
   "zrodlo": "t,wlasciwosc",
@@ -13543,6 +13725,13 @@
   "zrodlo": "t",
   "liczba": false
  },
+ "On disk": {
+  "pliki": [
+   "src/renderer/src/extensions/mod_management/components/plan_page/PlanDestinationDetail.tsx"
+  ],
+  "zrodlo": "wlasciwosc",
+  "liczba": false
+ },
  "On Start": {
   "pliki": [
    "src/renderer/src/extensions/starter_dashlet/ToolEditDialog.tsx"
@@ -13632,13 +13821,6 @@
   "zrodlo": "t,wlasciwosc",
   "liczba": false
  },
- "Open archive": {
-  "pliki": [
-   "src/renderer/src/extensions/mod_management/hooks/use_mod_actions/useModActions.hook.tsx"
-  ],
-  "zrodlo": "wlasciwosc",
-  "liczba": false
- },
  "Open Archive": {
   "pliki": [
    "extensions/open-directory/src/index.ts",
@@ -13673,7 +13855,7 @@
    "extensions/open-directory/src/index.ts",
    "src/renderer/src/extensions/gamemode_management/index.ts"
   ],
-  "zrodlo": "api,t",
+  "zrodlo": "api",
   "liczba": false
  },
  "Open Game Mods Folder": {
@@ -13704,13 +13886,6 @@
    "src/renderer/src/extensions/extension_manager/BrowseExtensions.tsx"
   ],
   "zrodlo": "t,wlasciwosc",
-  "liczba": false
- },
- "Open in file manager": {
-  "pliki": [
-   "src/renderer/src/extensions/mod_management/hooks/use_mod_actions/useModActions.hook.tsx"
-  ],
-  "zrodlo": "wlasciwosc",
   "liczba": false
  },
  "Open in File Manager": {
@@ -13778,7 +13953,7 @@
   "pliki": [
    "src/renderer/src/extensions/gamemode_management/index.ts"
   ],
-  "zrodlo": "t",
+  "zrodlo": "api",
   "liczba": false
  },
  "Open Mod in Webbrowser": {
@@ -13820,7 +13995,7 @@
   "pliki": [
    "src/renderer/src/extensions/nexus_integration/index.tsx"
   ],
-  "zrodlo": "t",
+  "zrodlo": "api",
   "liczba": false
  },
  "Open on Nexus Mods": {
@@ -13895,6 +14070,14 @@
   "zrodlo": "wlasciwosc",
   "liczba": false
  },
+ "Operations": {
+  "pliki": [
+   "src/renderer/src/extensions/mod_management/components/plan_page/PlanDestinationDetail.tsx",
+   "src/renderer/src/extensions/mod_management/components/plan_page/PlanView.tsx"
+  ],
+  "zrodlo": "wlasciwosc",
+  "liczba": false
+ },
  "Optional": {
   "pliki": [
    "src/renderer/src/extensions/collections/views/CollectionPageEdit/ModsEditPage.tsx"
@@ -13947,9 +14130,10 @@
  },
  "Other": {
   "pliki": [
+   "src/renderer/src/extensions/browse_nexus/hooks/use_mod_browsing_feedback/useModBrowsingFeedback.hook.tsx",
    "src/renderer/src/extensions/gamemode_management/index.ts"
   ],
-  "zrodlo": "wlasciwosc",
+  "zrodlo": "t,wlasciwosc",
   "liczba": false
  },
  "Other Games": {
@@ -14018,7 +14202,8 @@
  "Path": {
   "pliki": [
    "src/renderer/src/extensions/collections/views/Tools.tsx",
-   "src/renderer/src/extensions/gamemode_management/index.ts"
+   "src/renderer/src/extensions/gamemode_management/index.ts",
+   "src/renderer/src/extensions/mod_management/components/plan_page/PlanFilters.tsx"
   ],
   "zrodlo": "t,wlasciwosc",
   "liczba": false
@@ -14146,6 +14331,15 @@
   ],
   "zrodlo": "t",
   "liczba": true
+ },
+ "Plan": {
+  "pliki": [
+   "src/renderer/src/extensions/mod_management/components/plan_page/PlanPage.tsx",
+   "src/renderer/src/extensions/mod_management/components/plan_page/PlanView.tsx",
+   "src/renderer/src/extensions/mod_management/index.ts"
+  ],
+  "zrodlo": "api,wlasciwosc",
+  "liczba": false
  },
  "Play": {
   "pliki": [
@@ -14778,6 +14972,13 @@
   "zrodlo": "wlasciwosc",
   "liczba": false
  },
+ "Previous lockfile": {
+  "pliki": [
+   "src/renderer/src/extensions/mod_management/components/plan_page/PlanDestinationDetail.tsx"
+  ],
+  "zrodlo": "wlasciwosc",
+  "liczba": false
+ },
  "Previous page": {
   "pliki": [
    "src/renderer/src/ui/components/pagination/Pagination.tsx"
@@ -15334,13 +15535,6 @@
   "zrodlo": "api,t",
   "liczba": false
  },
- "Refresh content": {
-  "pliki": [
-   "src/renderer/src/extensions/mod_management/hooks/use_mod_actions/useModActions.hook.tsx"
-  ],
-  "zrodlo": "wlasciwosc",
-  "liczba": false
- },
  "Refresh Content": {
   "pliki": [
    "extensions/mod-content/src/index.tsx",
@@ -15441,6 +15635,20 @@
   "zrodlo": "wlasciwosc",
   "liczba": false
  },
+ "Reinstalling will mean downloading again.": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_details/delete_mod_files_modal/DeleteModFilesModal.tsx"
+  ],
+  "zrodlo": "t",
+  "liczba": false
+ },
+ "Reinstalling will mean downloading again. Uninstalled files can only be selected when this is ticked.": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_details/delete_mod_files_modal/DeleteModFilesModal.tsx"
+  ],
+  "zrodlo": "t",
+  "liczba": false
+ },
  "Relations to other mods": {
   "pliki": [
    "extensions/mod-dependency-manager/src/index.tsx"
@@ -15513,7 +15721,6 @@
    "src/renderer/src/extensions/gamebryo_plugin_management/views/DependencyIcon.tsx",
    "src/renderer/src/extensions/gamebryo_plugin_management/views/GroupEditor.tsx",
    "src/renderer/src/extensions/gamemode_management/views/PathSelection.tsx",
-   "src/renderer/src/extensions/mod_management/hooks/use_collection_group_actions/useCollectionGroupActions.hook.tsx",
    "src/renderer/src/extensions/mod_management/hooks/use_mod_actions/useModActions.hook.tsx",
    "src/renderer/src/extensions/mod_management/views/ModList.tsx",
    "src/renderer/src/extensions/profile_management/views/ProfileItem.tsx",
@@ -15523,6 +15730,34 @@
    "src/renderer/src/extensions/starter_dashlet/ToolButton.tsx"
   ],
   "zrodlo": "t,wlasciwosc",
+  "liczba": false
+ },
+ "Remove {{count}} filters": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_list_empty_state/ModListEmptyState.tsx"
+  ],
+  "zrodlo": "t",
+  "liczba": true
+ },
+ "Remove {{file}} from your game": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_details/delete_mod_files_modal/DeleteModFilesModal.tsx"
+  ],
+  "zrodlo": "t",
+  "liczba": false
+ },
+ "Remove 1 filter": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_list_empty_state/ModListEmptyState.tsx"
+  ],
+  "zrodlo": "t",
+  "liczba": false
+ },
+ "Remove adult content filter": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/util/mod_filters/adult_content/adultContent.ts"
+  ],
+  "zrodlo": "t",
   "liczba": false
  },
  "Remove All": {
@@ -15583,10 +15818,9 @@
  },
  "Remove from Collection": {
   "pliki": [
-   "src/renderer/src/extensions/collections/views/CollectionPageView/index.tsx",
-   "src/renderer/src/extensions/mod_management/hooks/use_mod_actions/useModActions.hook.tsx"
+   "src/renderer/src/extensions/collections/views/CollectionPageView/index.tsx"
   ],
-  "zrodlo": "t,wlasciwosc",
+  "zrodlo": "t",
   "liczba": false
  },
  "Remove from Collection...": {
@@ -15617,6 +15851,13 @@
    "src/renderer/src/extensions/mod_management/views/ModList.tsx"
   ],
   "zrodlo": "wlasciwosc",
+  "liczba": false
+ },
+ "Remove mod files": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_details/delete_mod_files_modal/DeleteModFilesModal.tsx"
+  ],
+  "zrodlo": "t",
   "liczba": false
  },
  "Remove mod only": {
@@ -15693,14 +15934,7 @@
  },
  "Remove time range filter": {
   "pliki": [
-   "src/renderer/src/extensions/browse_nexus/components/browse_mods/browse_mods_bar/BrowseModsBar.tsx"
-  ],
-  "zrodlo": "t",
-  "liczba": false
- },
- "Remove version": {
-  "pliki": [
-   "src/renderer/src/extensions/mod_management/components/mod_version/ModVersion.tsx"
+   "src/renderer/src/extensions/browse_nexus/util/mod_filters/time_range/timeRange.ts"
   ],
   "zrodlo": "t",
   "liczba": false
@@ -15735,8 +15969,9 @@
  },
  "Rename view": {
   "pliki": [
+   "src/renderer/src/extensions/browse_nexus/hooks/use_browse_mods_views/useBrowseModsViews.hook.tsx",
    "src/renderer/src/extensions/mod_management/components/mods_table_toolbar/ModsTableToolbar.tsx",
-   "src/renderer/src/extensions/mod_management/components/mods_table_view_name_modal/ModsTableViewNameModal.tsx"
+   "src/renderer/src/ui/components/view_picker/view_name_modal/ViewNameModal.tsx"
   ],
   "zrodlo": "t",
   "liczba": false
@@ -15802,6 +16037,13 @@
    "extensions/mod-report/src/index.ts"
   ],
   "zrodlo": "wlasciwosc",
+  "liczba": false
+ },
+ "Report mod": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_details/mod_menu/ModMenu.tsx"
+  ],
+  "zrodlo": "t",
   "liczba": false
  },
  "Report Suggestion": {
@@ -15960,9 +16202,23 @@
   "zrodlo": "t",
   "liczba": false
  },
+ "Reset adult content to default": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/util/mod_filters/adult_content/adultContent.ts"
+  ],
+  "zrodlo": "t",
+  "liczba": false
+ },
  "Reset customized groups between \"{{first}}@{{firstGroup}}\" and \"{{second}}@{{secondGroup}}\"": {
   "pliki": [
    "src/renderer/src/extensions/gamebryo_plugin_management/autosort.ts"
+  ],
+  "zrodlo": "t",
+  "liczba": false
+ },
+ "Reset date to default": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/util/mod_filters/time_range/timeRange.ts"
   ],
   "zrodlo": "t",
   "liczba": false
@@ -15997,7 +16253,8 @@
  },
  "Reset to default": {
   "pliki": [
-   "src/renderer/src/ui/components/display_options/useDisplayOptionsAction.hook.tsx"
+   "src/renderer/src/ui/components/display_options/useDisplayOptionsAction.hook.tsx",
+   "src/renderer/src/ui/components/edited_view_strip/EditedViewStrip.tsx"
   ],
   "zrodlo": "t",
   "liczba": false
@@ -16035,6 +16292,13 @@
    "src/renderer/src/extensions/gamebryo_plugin_management/views/GroupEditor.tsx"
   ],
   "zrodlo": "wlasciwosc",
+  "liczba": false
+ },
+ "Resize {{name}}": {
+  "pliki": [
+   "src/renderer/src/ui/components/table/table_column_resizer/TableColumnResizer.tsx"
+  ],
+  "zrodlo": "t",
   "liczba": false
  },
  "Resize the list and details": {
@@ -16478,6 +16742,13 @@
   "zrodlo": "t,wlasciwosc",
   "liczba": false
  },
+ "Save as new view": {
+  "pliki": [
+   "src/renderer/src/ui/components/edited_view_strip/EditedViewStrip.tsx"
+  ],
+  "zrodlo": "t",
+  "liczba": false
+ },
  "Save change": {
   "pliki": [
    "src/renderer/src/extensions/mod_management/views/ExternalChangeDialog.tsx"
@@ -16595,6 +16866,13 @@
    "extensions/gamebryo-savegame-management/src/savegameAttributes.tsx"
   ],
   "zrodlo": "wlasciwosc",
+  "liczba": false
+ },
+ "Saves your current filters and sorting as a view you can return to.": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/hooks/use_browse_mods_views/useBrowseModsViews.hook.tsx"
+  ],
+  "zrodlo": "t",
   "liczba": false
  },
  "Saving manifest failed": {
@@ -16720,8 +16998,7 @@
  "Search": {
   "pliki": [
    "extensions/mod-dependency-manager/src/views/SearchBox.tsx",
-   "src/renderer/src/extensions/extension_manager/BrowseExtensions.tsx",
-   "src/renderer/src/extensions/mod_management/components/mods_table_toolbar/ModsTableToolbar.tsx"
+   "src/renderer/src/extensions/extension_manager/BrowseExtensions.tsx"
   ],
   "zrodlo": "t",
   "liczba": false
@@ -16750,6 +17027,27 @@
  "Search games...": {
   "pliki": [
    "src/renderer/src/extensions/gamemode_management/views/GamePicker.tsx"
+  ],
+  "zrodlo": "t",
+  "liczba": false
+ },
+ "Search mods...": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_search_box/ModSearchBox.tsx"
+  ],
+  "zrodlo": "t",
+  "liczba": false
+ },
+ "Search on website": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_list_empty_state/ModListEmptyState.tsx"
+  ],
+  "zrodlo": "t",
+  "liczba": false
+ },
+ "Search or filters didn't work as expected": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/hooks/use_mod_browsing_feedback/useModBrowsingFeedback.hook.tsx"
   ],
   "zrodlo": "t",
   "liczba": false
@@ -17036,23 +17334,16 @@
   "zrodlo": "t",
   "liczba": false
  },
- "Selected mods actions": {
-  "pliki": [
-   "src/renderer/src/extensions/mod_management/components/mods_table_switch/ModsTableSwitch.tsx"
-  ],
-  "zrodlo": "t",
-  "liczba": false
- },
- "Selected mods enabled": {
-  "pliki": [
-   "src/renderer/src/extensions/mod_management/components/mods_table_switch/ModsTableSwitch.tsx"
-  ],
-  "zrodlo": "t",
-  "liczba": false
- },
  "Send anonymously": {
   "pliki": [
    "extensions/feedback/src/views/FeedbackView.tsx"
+  ],
+  "zrodlo": "t",
+  "liczba": false
+ },
+ "Send feedback": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/hooks/use_mod_browsing_feedback/useModBrowsingFeedback.hook.tsx"
   ],
   "zrodlo": "t",
   "liczba": false
@@ -17245,6 +17536,13 @@
   "zrodlo": "t,wlasciwosc",
   "liczba": false
  },
+ "Show all content": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/util/mod_filters/adult_content/adultContent.ts"
+  ],
+  "zrodlo": "t",
+  "liczba": false
+ },
  "Show bundled extensions": {
   "pliki": [
    "src/renderer/src/extensions/extension_manager/hooks/useDisplayOptionsAction.hook.tsx"
@@ -17273,6 +17571,13 @@
  "Show Empty": {
   "pliki": [
    "src/renderer/src/extensions/category_management/hooks/CategoryToolbarActionsHook.ts"
+  ],
+  "zrodlo": "t",
+  "liczba": false
+ },
+ "Show game artwork": {
+  "pliki": [
+   "src/renderer/src/extensions/settings_interface/SettingsInterface.tsx"
   ],
   "zrodlo": "t",
   "liczba": false
@@ -17306,6 +17611,13 @@
   "zrodlo": "t",
   "liczba": false
  },
+ "Show only adult content": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/util/mod_filters/adult_content/adultContent.ts"
+  ],
+  "zrodlo": "t",
+  "liczba": false
+ },
  "Show previous mod": {
   "pliki": [
    "src/renderer/src/extensions/collections/views/CollectionPageView/SlideshowControls.tsx"
@@ -17320,9 +17632,23 @@
   "zrodlo": "t",
   "liczba": false
  },
+ "Show the open game's artwork behind Vortex.": {
+  "pliki": [
+   "src/renderer/src/extensions/settings_interface/SettingsInterface.tsx"
+  ],
+  "zrodlo": "t",
+  "liczba": false
+ },
  "Show Usage Instructions": {
   "pliki": [
    "src/renderer/src/controls/Usage.tsx"
+  ],
+  "zrodlo": "t",
+  "liczba": false
+ },
+ "Showing {{loaded}} of {{total}} mods": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_list/ModList.tsx"
   ],
   "zrodlo": "t",
   "liczba": false
@@ -17343,6 +17669,7 @@
  },
  "Skip": {
   "pliki": [
+   "src/renderer/src/extensions/browse_nexus/hooks/use_mod_browsing_feedback/useModBrowsingFeedback.hook.tsx",
    "src/renderer/src/extensions/browser/views/BrowserView.tsx",
    "src/renderer/src/extensions/mod_management/InstallManager.ts",
    "src/renderer/src/extensions/mod_management/preStartDeployHook.ts"
@@ -17364,11 +17691,32 @@
   "zrodlo": "t",
   "liczba": false
  },
+ "Skip the website and install instantly.": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/hooks/use_mod_upsell/useModUpsell.hook.tsx"
+  ],
+  "zrodlo": "t",
+  "liczba": false
+ },
+ "Skip the website and update instantly.": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/hooks/use_mod_upsell/useModUpsell.hook.tsx"
+  ],
+  "zrodlo": "t",
+  "liczba": false
+ },
  "Slow downloads": {
   "pliki": [
    "extensions/feedback/src/views/FeedbackView.tsx"
   ],
   "zrodlo": "api",
+  "liczba": false
+ },
+ "Slow or unresponsive": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/hooks/use_mod_browsing_feedback/useModBrowsingFeedback.hook.tsx"
+  ],
+  "zrodlo": "t",
   "liczba": false
  },
  "SMAPI is required to mod Stardew Valley.": {
@@ -17672,10 +18020,9 @@
  "Source": {
   "pliki": [
    "src/renderer/src/extensions/collections/views/CollectionPageEdit/ModsEditPage.tsx",
-   "src/renderer/src/extensions/mod_management/hooks/use_mods_table_data_columns/useModsTableDataColumns.hook.tsx",
    "src/renderer/src/extensions/mod_management/index.ts"
   ],
-  "zrodlo": "t,wlasciwosc",
+  "zrodlo": "wlasciwosc",
   "liczba": false
  },
  "Source files were deleted (\"Save\" will remove the corresponding files permanently, \"Revert\" will restore them)": {
@@ -17848,6 +18195,13 @@
   "zrodlo": "wlasciwosc",
   "liczba": false
  },
+ "State": {
+  "pliki": [
+   "src/renderer/src/extensions/mod_management/components/plan_page/PlanView.tsx"
+  ],
+  "zrodlo": "wlasciwosc",
+  "liczba": false
+ },
  "Status": {
   "pliki": [
    "src/renderer/src/extensions/collections/views/CollectionPageView/index.tsx",
@@ -17855,8 +18209,6 @@
    "src/renderer/src/extensions/collections/views/Tools.tsx",
    "src/renderer/src/extensions/extension_manager/tableAttributes.tsx",
    "src/renderer/src/extensions/gamebryo_plugin_management/views/PluginList.tsx",
-   "src/renderer/src/extensions/mod_management/components/mods_table_switch/ModsTableSwitch.tsx",
-   "src/renderer/src/extensions/mod_management/util/mods_table_views/modsTableViews.ts",
    "src/renderer/src/extensions/mod_management/views/ModList.tsx"
   ],
   "zrodlo": "t,wlasciwosc",
@@ -17915,7 +18267,7 @@
   "pliki": [
    "src/renderer/src/extensions/profile_management/index.ts"
   ],
-  "zrodlo": "t",
+  "zrodlo": "api",
   "liczba": false
  },
  "Stuck? Please check your vortex.log file.": {
@@ -18036,13 +18388,6 @@
    "src/renderer/src/util/migrate.ts"
   ],
   "zrodlo": "wlasciwosc",
-  "liczba": false
- },
- "Switch version or variant": {
-  "pliki": [
-   "src/renderer/src/extensions/mod_management/components/mod_version/ModVersion.tsx"
-  ],
-  "zrodlo": "t",
   "liczba": false
  },
  "Switching to Beta update channel": {
@@ -18178,6 +18523,42 @@
    "extensions/feedback/src/views/FeedbackView.tsx"
   ],
   "zrodlo": "wlasciwosc",
+  "liczba": false
+ },
+ "Thanks for letting us know": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/hooks/use_mod_browsing_feedback/useModBrowsingFeedback.hook.tsx"
+  ],
+  "zrodlo": "t",
+  "liczba": false
+ },
+ "Thanks for your feedback": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/components/browse_mods/browse_mods_bar/BrowseModsBar.tsx",
+   "src/renderer/src/extensions/browse_nexus/components/browse_mods/load_more_feedback/LoadMoreFeedback.tsx"
+  ],
+  "zrodlo": "t",
+  "liczba": false
+ },
+ "Thanks! This helps us improve.": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/hooks/use_mod_browsing_feedback/useModBrowsingFeedback.hook.tsx"
+  ],
+  "zrodlo": "t",
+  "liczba": false
+ },
+ "That's every mod Vortex can show for this search.": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_list_empty_state/ModListEmptyState.tsx"
+  ],
+  "zrodlo": "t",
+  "liczba": false
+ },
+ "That's every mod Vortex can show for this view.": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_list_empty_state/ModListEmptyState.tsx"
+  ],
+  "zrodlo": "t",
   "liczba": false
  },
  "The \"{{game}}\" game extension requires a widely used 3rd party assembly patching/injection library called Bepis Injector Extensible (BepInEx).{{bl}}BepInEx may be a hard requirement for some mods to function in-game in which case you should manually download and install the latest {{bixUrl}} in order for the mods to work!{{bl}}Choose the \"BepInEx_x64_...zip\" variant - you can then drag and drop it inside the mods page's \"Drop area\" to have Vortex install it as any other mod.{{bl}}If you installed the BepInEx package through Vortex, don't forget to enable it and click \"Deploy Mods\", for the package to be linked to your game's directory.": {
@@ -18797,7 +19178,7 @@
   "zrodlo": "wlasciwosc",
   "liczba": false
  },
- "The mods couldn't be loaded. Try again, or go to another page.": {
+ "The mods couldn't be loaded. Try again.": {
   "pliki": [
    "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_list/ModList.tsx"
   ],
@@ -19112,6 +19493,13 @@
  "There are mod dependency rules that aren't fulfilled.": {
   "pliki": [
    "extensions/mod-dependency-manager/src/index.tsx"
+  ],
+  "zrodlo": "t",
+  "liczba": false
+ },
+ "There are no files of this mod for Vortex to remove.": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/hooks/use_delete_mod_files/useDeleteModFiles.hook.tsx"
   ],
   "zrodlo": "t",
   "liczba": false
@@ -19519,6 +19907,13 @@
   "zrodlo": "t",
   "liczba": false
  },
+ "This mod isn't available through Vortex. Download it from Nexus Mods instead.": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_details/mod_install_button/ModInstallButton.tsx"
+  ],
+  "zrodlo": "t",
+  "liczba": false
+ },
  "This mod isn't installed.": {
   "pliki": [
    "src/renderer/src/extensions/collections/views/CollectionPageEdit/ModsEditPage.tsx"
@@ -19850,13 +20245,6 @@
   "zrodlo": "api",
   "liczba": false
  },
- "Toggle columns": {
-  "pliki": [
-   "src/renderer/src/extensions/mod_management/components/mods_table_column_toggles/ModsTableColumnToggles.tsx"
-  ],
-  "zrodlo": "t",
-  "liczba": false
- },
  "Toggle Columns": {
   "pliki": [
    "src/renderer/src/controls/Table.tsx"
@@ -19975,7 +20363,21 @@
  },
  "Trending": {
   "pliki": [
-   "src/renderer/src/extensions/browse_nexus/components/browse_mods/browse_mods_bar/BrowseModsBar.tsx"
+   "src/renderer/src/extensions/browse_nexus/hooks/use_browse_mods_views/useBrowseModsViews.hook.tsx"
+  ],
+  "zrodlo": "t",
+  "liczba": false
+ },
+ "Try a different search or remove filters.": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_list_empty_state/ModListEmptyState.tsx"
+  ],
+  "zrodlo": "t",
+  "liczba": false
+ },
+ "Try a different search.": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_list_empty_state/ModListEmptyState.tsx"
   ],
   "zrodlo": "t",
   "liczba": false
@@ -20011,6 +20413,13 @@
    "src/renderer/src/extensions/mod_management/views/ModList.tsx"
   ],
   "zrodlo": "api,t",
+  "liczba": false
+ },
+ "Try removing some filters.": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_list_empty_state/ModListEmptyState.tsx"
+  ],
+  "zrodlo": "t",
   "liczba": false
  },
  "Try the new mod list. Some features aren't supported yet.": {
@@ -20170,8 +20579,7 @@
  },
  "Undecided": {
   "pliki": [
-   "src/renderer/src/extensions/collections/views/CollectionPageView/CollectionOverview.tsx",
-   "src/renderer/src/extensions/nexus_integration/views/EndorseModButton.tsx"
+   "src/renderer/src/extensions/collections/views/CollectionPageView/CollectionOverview.tsx"
   ],
   "zrodlo": "t",
   "liczba": false
@@ -20214,10 +20622,26 @@
  },
  "Uninstall": {
   "pliki": [
+   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_details/delete_mod_files_modal/DeleteModFilesModal.tsx",
+   "src/renderer/src/extensions/browse_nexus/hooks/use_delete_mod_files/useDeleteModFiles.hook.tsx",
    "src/renderer/src/extensions/mod_management/hooks/use_mod_actions/useModActions.hook.tsx"
   ],
-  "zrodlo": "wlasciwosc",
+  "zrodlo": "t,wlasciwosc",
   "liczba": false
+ },
+ "uninstall {{count}} file": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_details/delete_mod_files_modal/DeleteModFilesModal.tsx"
+  ],
+  "zrodlo": "t",
+  "liczba": true
+ },
+ "Uninstall {{count}} file": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_details/delete_mod_files_modal/DeleteModFilesModal.tsx"
+  ],
+  "zrodlo": "t",
+  "liczba": true
  },
  "Uninstall mod": {
   "pliki": [
@@ -20228,17 +20652,10 @@
  },
  "Uninstalled": {
   "pliki": [
-   "src/renderer/src/extensions/mod_management/components/mods_table_switch/ModsTableSwitch.tsx",
+   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_details/delete_mod_files_modal/DeleteModFilesModal.tsx",
    "src/renderer/src/extensions/mod_management/views/ModList.tsx"
   ],
   "zrodlo": "t,wlasciwosc",
-  "liczba": false
- },
- "Uninstalling…": {
-  "pliki": [
-   "src/renderer/src/extensions/mod_management/components/mod_row_actions/ModRowActions.tsx"
-  ],
-  "zrodlo": "t",
   "liczba": false
  },
  "Unique DLs": {
@@ -20258,7 +20675,6 @@
  "Unknown": {
   "pliki": [
    "src/renderer/src/extensions/gamemode_management/index.ts",
-   "src/renderer/src/extensions/mod_management/hooks/use_mods_table_data_columns/useModsTableDataColumns.hook.tsx",
    "src/renderer/src/extensions/mod_management/modAttributes.tsx"
   ],
   "zrodlo": "t,wlasciwosc",
@@ -20312,6 +20728,13 @@
    "src/renderer/src/extensions/collections/util/profileLink.ts"
   ],
   "zrodlo": "wlasciwosc",
+  "liczba": false
+ },
+ "Unlock 1-click updates": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/hooks/use_mod_upsell/useModUpsell.hook.tsx"
+  ],
+  "zrodlo": "t",
   "liczba": false
  },
  "Unlock max download speeds": {
@@ -20412,8 +20835,6 @@
  },
  "Up-to-date": {
   "pliki": [
-   "src/renderer/src/extensions/mod_management/components/mod_version/ModVersion.tsx",
-   "src/renderer/src/extensions/mod_management/components/mods_table_switch/ModsTableSwitch.tsx",
    "src/renderer/src/extensions/mod_management/views/ModList.tsx"
   ],
   "zrodlo": "t",
@@ -20421,6 +20842,7 @@
  },
  "Update": {
   "pliki": [
+   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_details/mod_install_button/ModInstallButton.tsx",
    "src/renderer/src/extensions/collections/index.ts",
    "src/renderer/src/extensions/collections/views/CollectionTile/NewRevisionMarker.tsx",
    "src/renderer/src/extensions/collections/views/CollectionTile/index.tsx",
@@ -20440,9 +20862,8 @@
  },
  "Update available": {
   "pliki": [
-   "src/renderer/src/extensions/mod_management/components/mod_version/ModVersion.tsx",
-   "src/renderer/src/extensions/mod_management/components/mods_table_switch/ModsTableSwitch.tsx",
    "src/renderer/src/extensions/mod_management/util/VersionFilter.tsx",
+   "src/renderer/src/extensions/mod_management/util/mod_status/modStatus.ts",
    "src/renderer/src/extensions/mod_management/views/ModList.tsx"
   ],
   "zrodlo": "t,wlasciwosc",
@@ -20479,16 +20900,9 @@
   "zrodlo": "wlasciwosc",
   "liczba": false
  },
- "Update to {{revision}}": {
+ "Update via mod page (free)": {
   "pliki": [
-   "src/renderer/src/extensions/mod_management/components/collection_revision/CollectionRevision.tsx"
-  ],
-  "zrodlo": "t",
-  "liczba": false
- },
- "Update to {{version}}": {
-  "pliki": [
-   "src/renderer/src/extensions/mod_management/components/mod_update/ModUpdate.tsx"
+   "src/renderer/src/extensions/browse_nexus/hooks/use_mod_upsell/useModUpsell.hook.tsx"
   ],
   "zrodlo": "t",
   "liczba": false
@@ -20505,13 +20919,6 @@
    "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_card/ModCard.tsx"
   ],
   "zrodlo": "t",
-  "liczba": false
- },
- "Updates": {
-  "pliki": [
-   "src/renderer/src/extensions/mod_management/util/mods_table_views/modsTableViews.ts"
-  ],
-  "zrodlo": "wlasciwosc",
   "liczba": false
  },
  "Updates are off in development mode. Set VORTEX_DEV_UPDATER=1 before starting Vortex to turn them on.": {
@@ -20580,6 +20987,13 @@
  "Uploaded": {
   "pliki": [
    "src/renderer/src/extensions/collections/views/CollectionPageView/CollectionOverview.tsx"
+  ],
+  "zrodlo": "t",
+  "liczba": false
+ },
+ "Uploaded {{time}}": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_details/main_file_picker/main_file_card/file_date/FileDate.tsx"
   ],
   "zrodlo": "t",
   "liczba": false
@@ -20718,6 +21132,13 @@
   "zrodlo": "t",
   "liczba": false
  },
+ "Useful search and filters": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/hooks/use_mod_browsing_feedback/useModBrowsingFeedback.hook.tsx"
+  ],
+  "zrodlo": "t",
+  "liczba": false
+ },
  "Userlist invalid": {
   "pliki": [
    "src/renderer/src/extensions/gamebryo_plugin_management/util/UserlistPersistor.ts"
@@ -20792,7 +21213,8 @@
  },
  "Various": {
   "pliki": [
-   "src/renderer/src/controls/table/TableDetail.tsx"
+   "src/renderer/src/controls/table/TableDetail.tsx",
+   "src/renderer/src/extensions/mod_management/components/registered_mod_property/RegisteredModProperty.tsx"
   ],
   "zrodlo": "t",
   "liczba": false
@@ -20833,7 +21255,6 @@
    "src/renderer/src/extensions/collections/views/CollectionPageView/index.tsx",
    "src/renderer/src/extensions/extension_manager/tableAttributes.tsx",
    "src/renderer/src/extensions/gamebryo_plugin_management/views/PluginList.tsx",
-   "src/renderer/src/extensions/mod_management/components/mods_table_switch/ModsTableSwitch.tsx",
    "src/renderer/src/extensions/mod_management/views/ModList.tsx"
   ],
   "zrodlo": "t,wlasciwosc",
@@ -20904,13 +21325,6 @@
   "zrodlo": "t",
   "liczba": false
  },
- "Versions": {
-  "pliki": [
-   "src/renderer/src/extensions/mod_management/components/mod_version/ModVersion.tsx"
-  ],
-  "zrodlo": "t",
-  "liczba": false
- },
  "Very old versions of Vortex will be locked out of network features eventually so please do keep Vortex up-to-date.": {
   "pliki": [
    "src/renderer/src/extensions/updater/SettingsUpdate.tsx"
@@ -20940,16 +21354,16 @@
   "zrodlo": "t",
   "liczba": false
  },
- "View and manage collections created by other users.": {
+ "View all main files": {
   "pliki": [
-   "src/renderer/src/extensions/collections/views/CollectionList/StartPage.tsx"
+   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_details/mod_install_button/ModInstallButton.tsx"
   ],
   "zrodlo": "t",
   "liczba": false
  },
- "View changelog": {
+ "View and manage collections created by other users.": {
   "pliki": [
-   "src/renderer/src/extensions/mod_management/components/changelog_button/ChangelogButton.tsx"
+   "src/renderer/src/extensions/collections/views/CollectionList/StartPage.tsx"
   ],
   "zrodlo": "t",
   "liczba": false
@@ -20961,16 +21375,16 @@
   "zrodlo": "wlasciwosc",
   "liczba": false
  },
- "View collection": {
+ "View Collection": {
   "pliki": [
-   "src/renderer/src/extensions/mod_management/hooks/use_collection_group_actions/useCollectionGroupActions.hook.tsx"
+   "src/renderer/src/extensions/collections/views/InstallDialog/InstallChangelogDialog.tsx"
   ],
   "zrodlo": "t",
   "liczba": false
  },
- "View Collection": {
+ "View comments": {
   "pliki": [
-   "src/renderer/src/extensions/collections/views/InstallDialog/InstallChangelogDialog.tsx"
+   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_details/mod_comments_coming_soon/ModCommentsComingSoon.tsx"
   ],
   "zrodlo": "t",
   "liczba": false
@@ -21019,6 +21433,13 @@
   "zrodlo": "api,t",
   "liczba": false
  },
+ "View more details": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_details/main_file_picker/main_file_card/MainFileCard.tsx"
+  ],
+  "zrodlo": "t",
+  "liczba": false
+ },
  "View not-yet-installed Downloads": {
   "pliki": [
    "src/renderer/src/extensions/download_management/views/DownloadView.tsx"
@@ -21049,8 +21470,7 @@
  },
  "View options": {
   "pliki": [
-   "src/renderer/src/extensions/browse_nexus/components/browse_mods/browse_mods_bar/BrowseModsBar.tsx",
-   "src/renderer/src/extensions/mod_management/components/mods_table_switch/ModsTableSwitch.tsx"
+   "src/renderer/src/extensions/browse_nexus/components/browse_mods/browse_mods_bar/BrowseModsBar.tsx"
   ],
   "zrodlo": "t",
   "liczba": false
@@ -21078,8 +21498,7 @@
  },
  "Views": {
   "pliki": [
-   "src/renderer/src/extensions/browse_nexus/components/browse_mods/browse_mods_bar/BrowseModsBar.tsx",
-   "src/renderer/src/extensions/mod_management/components/mods_table_toolbar/ModsTableToolbar.tsx"
+   "src/renderer/src/extensions/browse_nexus/hooks/use_browse_mods_views/useBrowseModsViews.hook.tsx"
   ],
   "zrodlo": "t",
   "liczba": false
@@ -21137,20 +21556,6 @@
   "zrodlo": "t",
   "liczba": false
  },
- "Vortex can't determine the correct update automatically.": {
-  "pliki": [
-   "src/renderer/src/extensions/mod_management/components/mod_update/ModUpdate.tsx"
-  ],
-  "zrodlo": "t",
-  "liczba": false
- },
- "Vortex can't identify this mod, so some features, including checking for updates and adding it to Collections, won't work.": {
-  "pliki": [
-   "src/renderer/src/extensions/mod_management/components/mod_update/ModUpdate.tsx"
-  ],
-  "zrodlo": "t",
-  "liczba": false
- },
  "Vortex cannot validate NMM's mod/archive files - this usually occurs when the NMM configuration is corrupt": {
   "pliki": [
    "extensions/nmm-import-tool/src/views/ImportDialog.tsx"
@@ -21189,13 +21594,6 @@
  "Vortex does not impose any speed limitations on downloads, that's handled by the server.": {
   "pliki": [
    "extensions/feedback/src/views/FeedbackView.tsx"
-  ],
-  "zrodlo": "t",
-  "liczba": false
- },
- "Vortex doesn't know where this mod came from, so it can't check for updates.": {
-  "pliki": [
-   "src/renderer/src/extensions/mod_management/components/mod_update/ModUpdate.tsx"
   ],
   "zrodlo": "t",
   "liczba": false
@@ -22130,6 +22528,13 @@
   "zrodlo": "t",
   "liczba": false
  },
+ "You can still view comments on the Nexus Mods website.": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_details/mod_comments_coming_soon/ModCommentsComingSoon.tsx"
+  ],
+  "zrodlo": "t",
+  "liczba": false
+ },
  "You can use bbcode here. If you put in two spaces, ": {
   "pliki": [
    "src/renderer/src/extensions/mod_management/views/ModList.tsx"
@@ -22208,6 +22613,41 @@
   "zrodlo": "t",
   "liczba": false
  },
+ "You have {{count}} archived file downloaded:": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_details/main_file_picker/other_files/OtherFiles.tsx"
+  ],
+  "zrodlo": "t",
+  "liczba": true
+ },
+ "You have {{count}} miscellaneous file downloaded:": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_details/main_file_picker/other_files/OtherFiles.tsx"
+  ],
+  "zrodlo": "t",
+  "liczba": true
+ },
+ "You have {{count}} old version downloaded:": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_details/main_file_picker/other_files/OtherFiles.tsx"
+  ],
+  "zrodlo": "t",
+  "liczba": true
+ },
+ "You have {{count}} optional file downloaded:": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_details/main_file_picker/other_files/OtherFiles.tsx"
+  ],
+  "zrodlo": "t",
+  "liczba": true
+ },
+ "You have {{count}} update file downloaded:": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_details/main_file_picker/other_files/OtherFiles.tsx"
+  ],
+  "zrodlo": "t",
+  "liczba": true
+ },
  "You have {{total}} mod(s) with file overrides that are involved in a modtype conflict:\n": {
   "pliki": [
    "extensions/mod-dependency-manager/src/util/disableModTypeConflicts.ts"
@@ -22225,7 +22665,7 @@
  "You have been blocked by the curator.": {
   "pliki": [
    "src/renderer/src/extensions/collections/views/CollectionPageView/CollectionOverview.tsx",
-   "src/renderer/src/extensions/nexus_integration/views/EndorseModButton.tsx"
+   "src/renderer/src/extensions/nexus_integration/views/endorse_mod_button/EndorseModButton.tsx"
   ],
   "zrodlo": "t",
   "liczba": false
@@ -22444,6 +22884,13 @@
    "src/renderer/src/extensions/mod_management/InstallManager.ts"
   ],
   "zrodlo": "wlasciwosc",
+  "liczba": false
+ },
+ "You've reached the end": {
+  "pliki": [
+   "src/renderer/src/extensions/browse_nexus/components/browse_mods/mod_list_empty_state/ModListEmptyState.tsx"
+  ],
+  "zrodlo": "t",
   "liczba": false
  },
  "Your \"My Documents\" folder is missing or is misconfigured. Please ensure that the folder is properly configured and accessible, then try again.": {

@@ -1,6 +1,6 @@
 {
   "name": "vortex-pl",
-  "version": "2.11.0-1",
+  "version": "2.12.0-1",
   "private": true,
   "description": "Polskie tłumaczenie interfejsu Vortex (Nexus Mods) 2.x",
   "type": "module",
