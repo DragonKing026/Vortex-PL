@@ -1,0 +1,51 @@
+name: Wydanie
+
+# Uruchamia właściciel: Actions → Wydanie → Run workflow (gałąź main). Wersja pochodzi z package.json,
+# opis z sekcji tej wersji w CHANGELOG.md.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: wydanie
+  cancel-in-progress: false
+
+jobs:
+  testy:
+    if: github.ref == 'refs/heads/main'
+    uses: ./.github/workflows/testy.yml # zizmor: ignore[self-repository]
+
+  wydanie:
+    needs: testy
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write # tag i wydanie na GitHubie
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: paczka
+          path: dist
+      - name: Wydanie na GitHubie
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          wersja="$(jq -r .version package.json)"
+          paczka="Vortex-PL-$wersja.zip"
+          test -f "dist/$paczka"
+          awk -v w="$wersja" '/^## /{ok=($2==w);next} ok' CHANGELOG.md > opis.md
+          if ! grep -q '[^[:space:]]' opis.md; then
+            echo "::error::CHANGELOG.md nie ma sekcji ## $wersja"
+            exit 1
+          fi
+          cat .github/instalacja.md >> opis.md
+          cd dist
+          sha256sum "$paczka" > "$paczka.sha256"
+          gh release create "v$wersja" "$paczka" "$paczka.sha256" \
+            --target "$GITHUB_SHA" --title "Vortex-PL $wersja" --notes-file ../opis.md

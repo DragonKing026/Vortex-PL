@@ -7,6 +7,7 @@
   "scripts": {
     "wyciagnij": "node scripts/wyciagnij.mjs",
     "sprawdz": "node scripts/sprawdz.mjs",
+    "sprawdz-locales": "node scripts/sprawdz-locales.mjs",
     "paczka": "node scripts/paczka.mjs",
     "podziel": "node scripts/podziel.mjs"
   },
