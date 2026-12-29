@@ -1,8 +1,10 @@
 name: Wydanie
 
-# Uruchamia właściciel: Actions → Wydanie → Run workflow (gałąź main). Wersja pochodzi z package.json,
-# opis z sekcji tej wersji w CHANGELOG.md.
+# Każdy push do main: jeśli wersja z package.json nie ma jeszcze taga, workflow robi testy i ją wydaje, inaczej kończy
+# bez zmian. Scalenie zmiany wersji do main oznacza więc wydanie. Opis pochodzi z sekcji tej wersji w CHANGELOG.md.
 on:
+  push:
+    branches: [main]
   workflow_dispatch:
 
 permissions:
@@ -13,8 +15,36 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  testy:
+  wersja:
     if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    outputs:
+      wydaj: ${{ steps.check.outputs.wydaj }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Czy ta wersja nie ma jeszcze taga
+        id: check
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          tag="v$(jq -r .version package.json)"
+          # Lists the tags with this prefix (an empty list, not an error, when there is none).
+          found="$(gh api "repos/$GH_REPO/git/matching-refs/tags/$tag" \
+            --jq "[.[] | select(.ref == \"refs/tags/$tag\")] | length")"
+          if [ "$found" = 0 ]; then
+            echo "wydaj=true" >> "$GITHUB_OUTPUT"
+            echo "Wydaję $tag." >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "$tag już istnieje - nic do wydania." >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+  testy:
+    needs: wersja
+    if: needs.wersja.outputs.wydaj == 'true'
     uses: ./.github/workflows/testy.yml # zizmor: ignore[self-repository]
 
   wydanie:

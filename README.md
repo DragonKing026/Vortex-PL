@@ -51,8 +51,8 @@ https://github.com/Nexus-Mods/Vortex.git vortex-src`.
 ## Wydanie
 
 1. Zmień wersję w `package.json` i dodaj jej sekcję w [CHANGELOG.md](CHANGELOG.md).
-2. Na GitHubie: **Actions → Wydanie → Run workflow** (gałąź `main`). Workflow powtarza testy, buduje paczkę i dopiero
-   potem tworzy tag i wydanie. Paczkę `.zip` z wydania wgraj ręcznie na Nexus Mods.
+2. Scal zmianę do `main`. Workflow **Wydanie** widzi wersję bez taga, powtarza testy, buduje paczkę i dopiero potem
+   tworzy tag i wydanie. Paczkę `.zip` z wydania wgraj ręcznie na Nexus Mods.
 
 ## Pliki
 
