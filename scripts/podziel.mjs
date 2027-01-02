@@ -2,6 +2,7 @@
 // Dzieli teksty/en.json na części do tłumaczenia (teksty pogrupowane po pliku źródłowym, żeby tłumacz miał kontekst).
 // Użycie: node scripts/podziel.mjs [liczba-części]   (domyślnie 8)
 // Pomija teksty już przetłumaczone w pl/common.json — po aktualizacji Vortexa dzieli tylko nowe.
+// Części z gotowym tłumaczeniem (pl-NN.json) zostają, nowe dostają kolejne numery. Kasuje tylko en-NN bez pl-NN.
 // Wynik: teksty/czesci/en-NN.json — { "<plik źródłowy>": { "<tekst>": { "liczba": bool } } }
 import fs from "node:fs";
 import path from "node:path";
@@ -23,9 +24,11 @@ const naCzesc = Math.ceil(razem / n);
 
 const dir = "teksty/czesci";
 fs.mkdirSync(dir, { recursive: true });
-for (const f of fs.readdirSync(dir)) if (/^en-\d+\.json$/.test(f)) fs.rmSync(path.join(dir, f));
+const numery = (jezyk) => fs.readdirSync(dir).map((f) => f.match(new RegExp(`^${jezyk}-(\\d+)\\.json$`))?.[1]).filter(Boolean);
+const gotowe = new Set(numery("pl"));
+for (const x of numery("en")) if (!gotowe.has(x)) fs.rmSync(path.join(dir, `en-${x}.json`));
 
-let nr = 1;
+let nr = Math.max(0, ...[...gotowe].map(Number)) + 1;
 let biezaca = {};
 let ile = 0;
 const zapisz = () => {

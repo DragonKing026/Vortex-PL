@@ -37,15 +37,16 @@ Uwaga: rozszerzenie przeciągnięte ręcznie do Vortexa nie pojawi się na liśc
 git -C vortex-src fetch --depth 1 origin tag v2.X.Y && git -C vortex-src checkout v2.X.Y   # albo świeży klon do vortex-src/
 npm install
 node scripts/wyciagnij.mjs      # teksty/en.json z nowej wersji
-node scripts/podziel.mjs 2      # części tylko z NOWYMI tekstami (pomija przetłumaczone w pl/common.json)
+node scripts/podziel.mjs 1      # kolejna część en-NN tylko z NOWYMI tekstami (pomija przetłumaczone w pl/common.json)
 # przetłumacz teksty/czesci/en-NN.json → pl-NN.json (wg SLOWNIK.md)
 node scripts/sprawdz.mjs teksty/czesci/pl-*.json
 node scripts/paczka.mjs --zainstaluj
 node scripts/sprawdz.mjs        # pełna kontrola pl/common.json; WSZYSTKO=1 pokazuje też braki
 ```
 
-Przy aktualizacji zachowaj stare części (`git mv` do `teksty/czesci/<wersja>/` albo scal do jednej) — `paczka.mjs` składa
-wszystkie `teksty/czesci/pl-*.json`. Kod Vortexa (`vortex-src/`) nie jest w repo: `git clone --depth 1 --branch v2.12.0
+Stare części zostają na miejscu: `podziel.mjs` nadaje nowym kolejne numery, a `paczka.mjs` składa wszystkie
+`teksty/czesci/pl-*.json`, dzięki czemu tłumaczenie działa też ze starszym Vortexem. Nowe klucze z `teksty/en-locales.json`
+przetłumacz w `teksty/pl-locales.json`. Kod Vortexa (`vortex-src/`) nie jest w repo: `git clone --depth 1 --branch v2.12.0
 https://github.com/Nexus-Mods/Vortex.git vortex-src`.
 
 ## Wydanie
